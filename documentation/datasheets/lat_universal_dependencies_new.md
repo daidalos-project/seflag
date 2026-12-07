@@ -31,7 +31,7 @@ ITTB = Index Thomisticus Treebank, UD Latin ITTB
 
 - latin_treebanks_ud_test was compiled out of existing treebanks by the Daidalos team
   - see: https://daidalos-projekt.de/
-- the UD data was created by different researchgroup for each treebank (see below).
+- the UD data was created by different research groups for each treebank (see below).
   - UD main coordinator: Joakim Nivre, see https://universaldependencies.org/introduction.html#project-organization (Sept. 2025)
 - the Perseus data was created by Tufts and Leipzig Universities, main contributers: Giuseppe G. A. Celano, Gregory Crane, Bridget Almas & al., see http://perseusdl.github.io/treebank_data/ (Sept. 2025)
   - UD conversion by Giuseppe G. A. Celano, see https://universaldependencies.org/treebanks/la_perseus/index.html#acknowledgments (contributers also listed there) (Sept. 2025)
