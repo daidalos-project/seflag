@@ -1,7 +1,9 @@
-# Lemmatization of LatinCy, greCy and Morpheus on the test sets of all Latin and Ancient Greek UD 2.15 treebanks
-# (Hugging Face Hub), as one table: one row per model, one column per dataset. Models that are restricted to a
-# language are not run on the other one; Morpheus handles both. Each cell matches the single-evaluation examples
-# latincy_lemma_ud.yaml, grecy_lemma_ud.yaml and morpheus_lemma_ud_*.yaml.
+# Lemmatization of LatinCy, greCy, Morpheus and Lamon on the test sets of all Latin and Ancient Greek UD 2.15
+# treebanks (Hugging Face Hub), as one table: one row per model, one column per dataset. Models that are restricted
+# to a language are not run on the other one; Morpheus handles both. Each model has its own options. The cells of
+# LatinCy, greCy and Lamon match the single-evaluation examples latincy_lemma_ud.yaml, grecy_lemma_ud.yaml and
+# lamon_lemma_ud.yaml. Morpheus only gets strip_homonym_digits here, while morpheus_lemma_ud_latin.yaml also
+# normalizes u/v.
 name: lemmatization-ud
 task: lemmatization
 matrix:
@@ -39,6 +41,12 @@ matrix:
         unknown: empty           # unanalysable words count as errors
       options:
         label_normalization: [strip_homonym_digits]   # Morpheus marks homonyms with numbers ('sum1')
+    - label: Lamon
+      language: la
+      model:
+        backend: lamon           # runs in a separate Python 3.8 environment that uv creates on first use
+      options:   # as in lamon_lemma_ud.yaml: homonym numbers ('cum2'), and v/j lemmas where UD mostly has u/i
+        label_normalization: [strip_homonym_digits, v_to_u, j_to_i]
   table:
     by_subset: false   # true: one column per treebank
     percent: true

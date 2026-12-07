@@ -159,6 +159,12 @@ fastText models and Morpheus.
   | none (example config) | 0.9196 | 0.9757 | 0.9818 | 0.8485 | 0.8903 | 0.9010 | 0.8725 |
   | `v_to_u`, `j_to_i` | 0.9350 | 0.9757 | 0.9818 | 0.8877 | 0.8920 | 0.9069 | 0.9230 |
   | `v_to_u`, `j_to_i`, `lowercase` | 0.9603 | 0.9757 | 0.9818 | 0.9716 | 0.9162 | 0.9448 | 0.9230 |
+* **Measured on UD Latin, tagging** (example configs, spaCy 3.8.18):
+
+  | task | total | CIRCSE | ITTB | LLCT | Perseus | PROIEL | UDante |
+  |---|---|---|---|---|---|---|---|
+  | UPOS (`latincy_pos_ud`) | 0.9553 | 0.9682 | 0.9818 | 0.9872 | 0.9381 | 0.8943 | 0.8992 |
+  | UFeats (`latincy_morph_ud`) | 0.7090 | 0.6207 | 0.7793 | 0.7615 | 0.7750 | 0.6049 | 0.6385 |
 
 ### greCy `grc_proiel_lg` 3.7.5
 
@@ -267,7 +273,7 @@ tokens):
 * **POS:** Lamon outputs Perseus positional tags, which the backend converts to UPOS. UPOS accuracy is 0.7074.
   Perseus has no PROPN, AUX, DET, PART or SCONJ: these gold tokens are tagged NOUN, VERB, PRON, ADV or CCONJ.
   They make up 19.0% of the test data (21,138 tokens), so the reachable maximum is 0.8102. On the remaining
-  tokens, Lamon is right 87.3% of the time.
+  tokens, Lamon is right 87.3% of the time. For comparison, LatinCy 3.9.8 (`latincy_pos_ud.yaml`) reaches 0.9553.
 * **Morphological features:** the backend converts the tags to the UD features Person, Number, Tense, Aspect, Mood,
   VerbForm, Voice, Gender, Case and Degree. It follows the harmonized conventions of five of the six UD Latin
   treebanks (CIRCSE, ITTB, LLCT, Perseus, UDante):
@@ -281,7 +287,7 @@ tokens):
   With `features: model` (only these 10 features), all features of a token are right in 0.6785 of the tokens
   (Perseus 0.8011, ITTB 0.7787, PROIEL 0.5930, CIRCSE 0.6025). The per-feature F1 ranges from 0.941 for Mood and
   0.921 for Number to 0.762 for Case and 0.214 for Degree. With `features: universal`, as for LatinCy, accuracy is
-  0.5872, because Lamon has no PronType, Poss, Reflex, NumType, Polarity, Abbr or Foreign. The deponent voice has
+  0.5872 (LatinCy 3.9.8: 0.7090), because Lamon has no PronType, Poss, Reflex, NumType, Polarity, Abbr or Foreign. The deponent voice has
   no UD value and is left out.
 
 ## Discrepancies in the example configurations

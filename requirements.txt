@@ -48,7 +48,7 @@ joblib==1.5.1
 json2table==1.1.5
 jsonlines==4.0.0
 kiwisolver==1.4.8
-la_core_web_lg @ https://huggingface.co/latincy/la_core_web_lg/resolve/main/la_core_web_lg-3.9.6-py3-none-any.whl#sha256=44309acc49e7fecae24ac77738676c4da67db14fa403299c8146f21fddfbcaf9
+la_core_web_lg @ https://huggingface.co/latincy/la_core_web_lg/resolve/main/la_core_web_lg-3.9.8-py3-none-any.whl#sha256=44309acc49e7fecae24ac77738676c4da67db14fa403299c8146f21fddfbcaf9
 la-latincy-lookups==1.0.0
 lamonpy==0.2.0
 langcodes==3.5.0

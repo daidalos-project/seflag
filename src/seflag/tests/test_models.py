@@ -51,6 +51,10 @@ def test_morphology(config_name, model, expected):
     test_readme_results(config_name, model, expected)
 
 
+def test_pos_tagging():
+    test_readme_results("latincy_pos_ud.yaml", "la_core_web_lg", 0.9553)
+
+
 @pytest.mark.parametrize("config_name, model, expected", [
     ("latincy_deps_ud.yaml", "la_core_web_lg", 0.7660),
     ("grecy_deps_ud.yaml", "grc_proiel_lg", 0.5663),
