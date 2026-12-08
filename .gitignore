@@ -1,5 +1,6 @@
 __pycache__/
 .*/
+!.github
 .env
 gold_standards/
 word_embeddings/

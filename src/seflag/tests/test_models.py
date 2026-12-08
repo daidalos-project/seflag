@@ -118,6 +118,29 @@ def test_lamon(config_name, expected):
         pytest.approx(expected, abs=5e-4)
 
 
+@pytest.fixture(scope="module")
+def load_each_fasttext_file_once():
+    """Loading a fastText .bin with gensim takes 10-20 s; three cases below share the Greek model. The loaded vectors
+    are only read (max_vocabulary and case_insensitive act in the backend, not on the vectors), so sharing them does
+    not change any score, and the loading code still runs once per file."""
+    fasttext = pytest.importorskip("gensim.models.fasttext")
+    original = fasttext.load_facebook_vectors
+    loaded: dict[str, object] = {}
+
+    def load_once(path, *args, **kwargs):
+        if args or kwargs:
+            return original(path, *args, **kwargs)
+        if path not in loaded:
+            loaded[path] = original(path)
+        return loaded[path]
+
+    patch = pytest.MonkeyPatch()
+    patch.setattr(fasttext, "load_facebook_vectors", load_once)
+    yield
+    patch.undo()
+
+
+@pytest.mark.usefixtures("load_each_fasttext_file_once")
 @pytest.mark.parametrize("config_name, overrides, metric, expected", [
     ("agree_similarity_grc_fasttext.yaml", {}, "spearman", 0.3805),
     # the setup of the original SEFLAG script (gensim's evaluate_word_pairs defaults)

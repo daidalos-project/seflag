@@ -38,6 +38,18 @@ jobs:
       - run: pip install ".[test]"
       - run: pytest -q
 
+  docs:
+    # the same build as on Read the Docs (.readthedocs.yaml): HTML from docs/, every warning is an error.
+    # The examples in docs/guides/ are executed by the core tests (src/seflag/tests/test_docs.py).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install . -r docs/requirements.txt
+      - run: sphinx-build -W --keep-going -b html docs docs/_build/html
+
   extras:
     # lightweight extras: Hub datasets, Morpheus (beta code; the build test uses make), word embeddings
     runs-on: ubuntu-latest
@@ -47,7 +59,28 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install ".[test,hf,morpheus,embeddings]"
-      - run: pytest -q
+      - run: pytest -q -m "not models"   # the regression tests against real models run in parallel, in "models"
+
+  models:
+    # regression tests against real models (test_models.py): the scores of the published results. Only the models
+    # these extras can run are tested here (word embeddings; spaCy models, Morpheus and Lamon skip themselves).
+    # Models and data are downloaded by URL or from the Hub (about 1.4 GB) and cached between runs. A cached file is
+    # used only if it matches the checksum pinned in the example configuration, so the cache cannot change results.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/seflag/downloads
+            ~/.cache/huggingface/hub
+          key: model-downloads-${{ hashFiles('src/seflag/examples/*.yaml') }}
+          restore-keys: model-downloads-
+      - run: pip install ".[test,hf,morpheus,embeddings]"
+      - run: pytest -q -m models
 
   ml:
     # transformers and flair backends with CPU-only PyTorch; the tests use tiny models built on the fly
