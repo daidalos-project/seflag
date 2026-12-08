@@ -14,12 +14,11 @@ from spacy.tokens import Doc
 from spacy.vocab import Vocab
 
 from seflag import provenance
+from seflag.applicability import check_kinds, check_predicted_layers, dataset_error
 from seflag.components import build_backend, build_dataset, build_task
 from seflag.config import EvaluationConfig
 from seflag.backends.base import check_predictions
-from seflag.backends.base import EmbeddingBackend
-from seflag.data.lexical import LexicalDataset
-from seflag.errors import ConfigError, DataError
+from seflag.errors import DataError, MissingAnnotationError
 from seflag.tasks.base import LexicalTask
 from seflag.normalization import get_pipeline
 
@@ -88,7 +87,10 @@ class EvaluationResult:
 
 def _run_tokens(config: EvaluationConfig, task, dataset, backend, timings: dict[str, float]):
     start: float = time.perf_counter()
-    gold: list[Doc] = dataset.load_docs(Vocab(), task.required_layers, config.options.max_sentences)
+    try:
+        gold: list[Doc] = dataset.load_docs(Vocab(), task.required_layers, config.options.max_sentences)
+    except MissingAnnotationError as e:
+        raise dataset_error(config.task.type, e.missing, e.present, config.options) from e
     if not gold:
         raise DataError("The dataset contains no sentences.")
     timings["load_data_s"] = time.perf_counter() - start
@@ -99,6 +101,7 @@ def _run_tokens(config: EvaluationConfig, task, dataset, backend, timings: dict[
     start = time.perf_counter()
     predicted: list[Doc] = backend.predict(inputs)
     check_predictions(inputs, predicted, config.model.backend)
+    check_predicted_layers(config.task.type, task, predicted, config.model.backend)
     timings["predict_s"] = time.perf_counter() - start
     logger.info("Annotated with %s backend in %.1fs", config.model.backend, timings["predict_s"])
 
@@ -123,17 +126,11 @@ def _run_lexical(config: EvaluationConfig, task, dataset, backend, timings: dict
 def run(config: EvaluationConfig) -> EvaluationResult:
     """Runs one evaluation: load gold data, annotate it with the model, compare, record provenance."""
     timings: dict[str, float] = {}
+    check_kinds(config)
     task = build_task(config)
     dataset = build_dataset(config)
     backend = build_backend(config)
 
-    if isinstance(task, LexicalTask) != isinstance(dataset, LexicalDataset) or \
-            isinstance(task, LexicalTask) != isinstance(backend, EmbeddingBackend):
-        raise ConfigError(
-            f"Task '{config.task.type}', dataset source '{config.dataset.source}' and backend "
-            f"'{config.model.backend}' do not fit together: word embedding tasks (word_similarity, word_retrieval, "
-            "synonym_selection) need a lexical dataset (word_pairs, word_choices) and an embedding backend "
-            "(gensim); all other tasks need sentence datasets and annotation backends.")
     if isinstance(task, LexicalTask):
         task_result = _run_lexical(config, task, dataset, backend, timings)
     else:

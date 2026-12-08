@@ -228,6 +228,7 @@ def test_transformers_backend_aligns_words_and_windows(tiny_token_classifier):
 def test_retokenizing_component_is_named(tmp_path, conllu_dir):
     """Pipelines must keep the gold tokens; the error names the component that changes them."""
     nlp = spacy.blank("la")
+    nlp.add_pipe("attribute_ruler").add([[{"ORTH": "cano"}]], {"LEMMA": "cano"})  # predicts at least one lemma
     nlp.add_pipe("entity_ruler").add_patterns([{"label": "PER", "pattern": [{"ORTH": "Arma"}, {"ORTH": "virum"}]}])
     nlp.add_pipe("merge_entities")
     nlp.to_disk(tmp_path / "model")

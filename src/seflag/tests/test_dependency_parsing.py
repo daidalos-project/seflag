@@ -4,7 +4,7 @@ from spacy.vocab import Vocab
 
 from seflag import load_config, registry, run
 from seflag.backends.base import Backend
-from seflag.errors import DataError
+from seflag.errors import DataError, NotApplicableError
 from seflag.tasks.dependency_parsing import tree_problems
 
 GOLD = """# sent_id = d1
@@ -122,5 +122,5 @@ def test_metric_selection_reduces_required_layers(evaluate, tmp_path):
     words = [(0, "root", "X", "", "a"), (1, "obj", "X", "", "b")]
     m = evaluate(words, metrics=["uas", "las"]).metrics
     assert m["las"] == 1.0 and "mlas" not in m
-    with pytest.raises(DataError, match="no 'lemma' annotations"):  # BLEX needs lemmas (checked first)
-        evaluate(words)
+    with pytest.raises(NotApplicableError, match="needs gold lemmas, morphological features and UPOS tags"):
+        evaluate(words)  # MLAS needs UPOS and features, BLEX lemmas

@@ -14,10 +14,15 @@ predictions line up with the gold words, and saving the results with their prove
 For sentence-based tasks, an evaluation runs these steps:
 
 1. The dataset adapter reads the gold sentences. SEFLAG turns them into spaCy `Doc` objects that carry the
-   annotation layers the task asks for in `required_layers`, and stops with an error if the dataset has none of them.
+   annotation layers the task asks for in `required_layers`. If the dataset has no annotation at all for one of
+   them (e.g. NER on a treebank), the evaluation stops before the model runs, and the error names the tasks that
+   do fit the dataset. Evaluation matrices check this for all cells before running any.
 2. The model receives the gold words of each sentence (after `options.input_normalization`) and returns one `Doc`
    per sentence. SEFLAG checks that each predicted `Doc` has exactly the gold words, so gold and predicted tokens
-   always line up one to one.
+   always line up one to one. It also checks that the model predicted the layers in the task's `predicted_layers`
+   at all (by default the same as `required_layers`); if not, the evaluation stops instead of reporting a score of
+   0. Override `predicted_layers` if the task reads some gold layers that it does not compare, as the lemmatization
+   task does for `exclude_upos`.
 3. `task.bind_backend(model)` lets the task ask the model about itself, e.g. which labels it can predict.
 4. `task.evaluate(gold, predicted)` compares the two lists of Docs and returns a
    {class}`~seflag.tasks.base.TaskResult`.

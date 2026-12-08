@@ -19,7 +19,7 @@ from spacy.tokens import Doc, Span
 from spacy.vocab import Vocab
 
 from seflag.enums import Layer
-from seflag.errors import DataError
+from seflag.errors import DataError, MissingAnnotationError
 
 
 @dataclass(slots=True)
@@ -192,12 +192,11 @@ def present_layers(records: list[SentenceRecord]) -> set[Layer]:
 
 
 def check_layers_present(records: list[SentenceRecord], layers: set[Layer]) -> None:
-    """Raises if a required layer is not annotated for any token (e.g. a dataset without lemmas)."""
-    for layer in sorted(layers):
-        if layer == Layer.ENTITIES:
-            if not any(r.entities is not None for r in records):
-                raise DataError("The dataset has no 'entities' annotations, which this task requires.")
-            continue
-        names: tuple[str, ...] = LAYERS[layer]
-        if not any(getattr(t, n) is not None for r in records for t in r.tokens for n in names):
-            raise DataError(f"The dataset has no '{layer}' annotations, which this task requires.")
+    """Raises :class:`MissingAnnotationError` if a required layer is not annotated for any token or sentence (e.g. a
+    dataset without lemmas)."""
+    present: set[Layer] = present_layers(records)
+    missing: set[Layer] = set(layers) - present
+    if missing:
+        names: str = ", ".join(f"'{layer}'" for layer in sorted(missing))
+        raise MissingAnnotationError(f"The dataset has no {names} annotations, which this task requires.", missing,
+                                     present)

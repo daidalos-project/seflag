@@ -40,6 +40,12 @@ class Task(ABC):
     def required_layers(self) -> set[Layer]:
         """Gold annotation layers needed by this task."""
 
+    @property
+    def predicted_layers(self) -> set[Layer]:
+        """Annotation layers this task compares in the predictions; if a model predicts none of one of them, the
+        evaluation stops instead of reporting a score of 0. Default: the same as :attr:`required_layers`."""
+        return self.required_layers
+
     def bind_backend(self, backend: Any) -> None:  # noqa: B027 - optional hook, deliberately empty
         """Called after prediction and before evaluation; lets a task query the backend (e.g. label inventories).
 

@@ -114,7 +114,10 @@ configuration file).
   | Entities | `doc.ents` (spaCy `Span` objects) |
 
 * **Leave out what the model does not know.** An empty lemma or tag is scored as wrong and counted as an empty
-  prediction, which is better than a guess that hides the gap.
+  prediction, which is better than a guess that hides the gap. If a model predicts nothing at all for a layer the
+  task compares (no lemma for any word, no parse), SEFLAG stops the evaluation and says so, instead of reporting a
+  score of 0. For entities, set `doc.ents` even when no entity was found (`doc.ents = []`): that marks every word
+  as outside an entity, which tells SEFLAG that the model does recognize entities.
 * **Do not normalize the output.** Gold and predicted labels are normalized together, with
   `options.label_normalization`, so that the choice is visible in the configuration.
 * **Load the model on first use**, not in `__init__`: SEFLAG builds the backend when it checks a configuration, which

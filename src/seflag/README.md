@@ -179,7 +179,10 @@ the data as it is.
 
 `seflag list -v` shows every task, data source, backend and normalizer with all its options and their allowed
 values. Configurations are validated completely when they are loaded, including each component's options, and
-misspelled names get a suggestion (`unknown task 'lemmatisation'; did you mean 'lemmatization'?`).
+misspelled names get a suggestion (`unknown task 'lemmatisation'; did you mean 'lemmatization'?`). Before a model
+runs, SEFLAG also checks that the dataset has the annotations the task needs (in a matrix, for every cell), and after
+the prediction that the model predicted them. A mismatch, such as NER on a treebank without named entities, stops
+with an explanation instead of a score of 0.
 
 Datasets and models differ in how they encode the same text in Unicode (elision marks, u/v, case, NFC vs NFD), which
 can change scores by several points. [ENCODING.md](https://github.com/daidalos-project/seflag/blob/main/src/seflag/ENCODING.md)

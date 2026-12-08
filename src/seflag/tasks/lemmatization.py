@@ -23,6 +23,10 @@ class LemmatizationTask(TokenLabelTask):
     def required_layers(self) -> set[Layer]:
         return {Layer.LEMMA, Layer.UPOS} if self.config.exclude_upos else {Layer.LEMMA}
 
+    @property
+    def predicted_layers(self) -> set[Layer]:
+        return {Layer.LEMMA}  # exclude_upos uses the gold UPOS tags only
+
     def label(self, token: Token) -> str:
         return token.lemma_
 

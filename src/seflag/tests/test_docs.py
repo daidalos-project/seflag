@@ -102,14 +102,15 @@ def test_model_guide(clean_registry, conllu_dir, tmp_path, monkeypatch, capsys):
     page = "adding-models.md"
     (lexicon,) = blocks(page, "text")
     monkeypatch.chdir(tmp_path)
-    Path("latin_lexicon.tsv").write_text(lexicon, encoding="utf-8")
+    # plus one word of the test treebank: a model that predicts no lemma at all stops the evaluation
+    Path("latin_lexicon.tsv").write_text(lexicon + "cano\tcano\tVERB\n", encoding="utf-8")
 
     namespace = run_python_blocks(page, {'"my_treebank/"': repr(str(conllu_dir))})
     assert "[('Belgae', '', ''), ('est', 'sum', 'AUX')]" in capsys.readouterr().out
     assert "lexicon" in registry.available("backends")
     result = namespace["result"]
     assert result.metrics["accuracy"] is not None and result.metrics["empty_predictions"] > 0
-    assert result.provenance["model"]["entries"] == 7
+    assert result.provenance["model"]["entries"] == 8
     assert namespace["model"].label_inventory("upos") >= {"PROPN", "AUX", "VERB"}
 
     Path("broken.tsv").write_text("Gallia Gallia PROPN\n", encoding="utf-8")

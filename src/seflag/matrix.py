@@ -37,6 +37,7 @@ fails (e.g. a model that is not installed) is reported in the table, and the oth
 
 from __future__ import annotations
 
+import itertools
 import json
 import logging
 import re
@@ -52,7 +53,7 @@ from seflag import __version__, registry
 from seflag.components import section_label
 from seflag.config import DatasetSpec, EvaluationConfig, ModelSpec, OutputOptions, TaskSpec, load_config
 from seflag.enums import ComponentKind, Language, TaskType
-from seflag.errors import ConfigError, SeflagError
+from seflag.errors import ConfigError, NotApplicableError, SeflagError
 from seflag.runner import EvaluationResult, run
 
 logger = logging.getLogger("seflag")
@@ -355,8 +356,56 @@ class MatrixResult:
         return directory
 
 
+def check_cells(matrix: MatrixConfig) -> None:
+    """Checks before any model runs that the task fits each cell's dataset (and model kind); raises
+    :class:`NotApplicableError` listing every cell that does not fit, e.g. NER on a treebank without entities.
+
+    Each dataset is read once. A dataset that cannot be read here is not checked; its cells fail when they run, as
+    other failures do.
+    """
+    from seflag.applicability import check_kinds, dataset_error
+    from seflag.components import build_dataset, build_task
+    from seflag.data.records import present_layers
+    from seflag.tasks.base import LexicalTask
+
+    problems: dict[str, list[str]] = {}  # explanation -> cells
+    layers_by_dataset: dict[str, set | None] = {}
+    for cell in (c for c in matrix.cells if c.config is not None):
+        config: EvaluationConfig = cell.config
+        try:
+            check_kinds(config)
+        except NotApplicableError as e:
+            problems.setdefault(str(e), []).append(f"{cell.dataset} × {cell.model}")
+            continue
+        task = build_task(config)
+        if isinstance(task, LexicalTask):
+            continue
+        key: str = json.dumps([config.dataset.model_dump(mode="json"), str(config.base_dir), config.language,
+                               config.options.max_sentences], sort_keys=True, default=str)
+        if key not in layers_by_dataset:
+            logger.info("Checking the annotations of %s", cell.dataset)
+            try:
+                records = itertools.islice(build_dataset(config).records(), config.options.max_sentences)
+                layers_by_dataset[key] = present_layers(list(records))
+            except SeflagError:
+                layers_by_dataset[key] = None
+        present = layers_by_dataset[key]
+        missing = task.required_layers - present if present is not None else set()
+        if missing:
+            error = dataset_error(config.task.type, missing, present, config.options)
+            problems.setdefault(str(error), []).append(f"{cell.dataset} × {cell.model}")
+    if problems:
+        raise NotApplicableError(
+            "The matrix was not run, because the task does not fit some of its cells:\n"
+            + "\n".join(f"  {', '.join(cells)}: {explanation}" for explanation, cells in problems.items()))
+
+
 def run_matrix(matrix: MatrixConfig, fail_fast: bool = False) -> MatrixResult:
-    """Runs all applicable cells of a matrix one after the other and collects their results."""
+    """Runs all applicable cells of a matrix one after the other and collects their results.
+
+    First, :func:`check_cells` makes sure that the task fits every cell; otherwise no cell is run.
+    """
+    check_cells(matrix)
     result = MatrixResult(name=matrix.name, cells=[], table_options=matrix.spec.table,
                           dataset_labels=matrix.dataset_labels, model_labels=matrix.model_labels,
                           source=matrix.source)
