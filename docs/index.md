@@ -1,0 +1,55 @@
+# SEFLAG
+
+**S**ystematic **E**valuation **F**ramework for NLP models and datasets in **L**atin and **A**ncient **G**reek.
+
+You describe an evaluation in a YAML file: task, language, dataset, model, and how predictions are compared with the
+gold standard. SEFLAG runs it without you having to deal with the formats and APIs of the individual NLP platforms,
+and saves every result together with everything needed to reproduce it.
+
+```bash
+pip install seflag
+seflag list -v                 # tasks, dataset sources, models and all their options
+seflag run my_evaluation.yaml  # prints the scores, writes seflag_results/<name>_<timestamp>.json
+```
+
+Where to start:
+
+* **New to SEFLAG?** The {doc}`overview` covers installation, the first evaluation, comparing several models and
+  the Python API.
+* **Evaluating on your own data?** {doc}`guides/adding-datasets` shows how to use data in existing formats without
+  writing code, and how to write a dataset adapter when that is not enough.
+* **Evaluating your own model or another NLP tool?** {doc}`guides/adding-models` shows which models work without
+  code, and how to write a backend for the others.
+* **Measuring something SEFLAG does not measure yet?** {doc}`guides/adding-tasks` shows how to write a task.
+* **Looking up an option?** The {doc}`reference/configuration` lists every option of every built-in component.
+
+```{toctree}
+:hidden:
+:caption: Getting started
+
+overview
+```
+
+```{toctree}
+:hidden:
+:caption: Guides
+
+guides/adding-datasets
+guides/adding-models
+guides/adding-tasks
+```
+
+```{toctree}
+:hidden:
+:caption: Background
+
+background/encoding
+```
+
+```{toctree}
+:hidden:
+:caption: Reference
+
+reference/configuration
+reference/api
+```
