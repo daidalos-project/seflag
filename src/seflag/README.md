@@ -14,6 +14,9 @@ package and model versions, and a fingerprint of the data.
 * **Data:** CoNLL-U and CoNLL-style column files, local or in any Hugging Face Hub repository, Hub datasets, and
   files downloaded by URL with checksum verification (e.g. from Zenodo).
 
+**Documentation:** <https://seflag.readthedocs.io>, with guides for adding your own datasets, models and tasks, and
+a reference of all configuration options.
+
 ## Installation
 
 ```bash
