@@ -26,7 +26,7 @@ pip install "seflag[all]"          # everything below
 ```
 
 Extras: `hf` (Hub datasets), `transformers`, `flair`, `morpheus` (Ancient Greek beta code conversion),
-`embeddings` (gensim). Python 3.10–3.13.
+`gensim` (word embeddings). Python 3.10–3.13.
 
 Models are installed separately. If a model is missing, `seflag run` prints the exact command, e.g. for LatinCy
 and greCy:
@@ -52,7 +52,7 @@ SEFLAG runs on Linux, macOS and Windows (tested in CI with Python 3.10 and 3.13 
 exception: **Morpheus is not available on native Windows.** It is built from C sources with `make`, and
 SEFLAG's Docker launcher cannot share its temporary files with a Linux container from Windows. Run SEFLAG in
 [WSL](https://learn.microsoft.com/windows/wsl/) instead, where everything works as on Linux. The optional
-extras (`hf`, `transformers`, `flair`, `embeddings`) are tested on Linux only.
+extras (`hf`, `transformers`, `flair`, `gensim`) are tested on Linux only.
 
 ## Quick start
 
@@ -317,7 +317,7 @@ The rules for each kind of component:
 * **Models** (`seflag.backends.base.Backend`) receive the gold tokens and must return one `Doc` per sentence with
   exactly these tokens; SEFLAG checks this after every prediction (`check_predictions`) and reports the first
   difference. Optional: `label_inventory()` (labels the model can predict), `metadata()` (versions for the
-  provenance). Word embeddings implement `seflag.backends.embeddings.EmbeddingBackend` instead.
+  provenance). Word embeddings implement `seflag.backends.base.EmbeddingBackend` instead.
 * **Datasets** (`seflag.data.base.DatasetAdapter`) yield `seflag.data.records.SentenceRecord` objects from
   `records()` and identify the exact data version in `fingerprint()`.
 * **Tasks** (`seflag.tasks.base.Task`) declare the gold annotation layers they need (`required_layers`) and compare

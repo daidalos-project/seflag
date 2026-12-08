@@ -22,6 +22,10 @@ jobs:
         run: |
           version=$(python -c "import re; print(re.search(r'__version__ = \"(.+)\"', open('src/seflag/__init__.py').read())[1])")
           test "v$version" = "$GITHUB_REF_NAME" || { echo "tag $GITHUB_REF_NAME does not match version $version"; exit 1; }
+      - name: Check that no deprecation survives into the release that removes it
+        run: |
+          pip install ".[test]"
+          pytest -q src/seflag/tests/test_deprecations.py
       - run: pip install build twine
       - run: python -m build
       - run: twine check --strict dist/*

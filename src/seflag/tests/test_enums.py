@@ -75,9 +75,12 @@ def test_typos_are_rejected_when_loading(conllu_dir, change, message):
 
 
 def test_auto_still_means_automatic():
-    assert MorpheusBackend.Config(language="auto").language is None
-    assert FlairBackend.Config(name="x", layer="auto").layer is None
-    assert HuggingFaceDataset.Config(repo="x", format="auto").format is None
+    with pytest.warns(FutureWarning, match="'auto'"):
+        assert MorpheusBackend.Config(language="auto").language is None
+    with pytest.warns(FutureWarning, match="'auto'"):
+        assert FlairBackend.Config(name="x", layer="auto").layer is None
+    with pytest.warns(FutureWarning, match="'auto'"):
+        assert HuggingFaceDataset.Config(repo="x", format="auto").format is None
     assert FlairBackend.Config(name="x", layer=PredictionLayer.UPOS).layer is PredictionLayer.UPOS
     assert MorpheusBackend.Config(unknown="form").unknown is FallbackLemma.FORM
 

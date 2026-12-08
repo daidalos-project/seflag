@@ -44,9 +44,11 @@ hf = ["datasets>=2.18", "huggingface-hub>=0.20"]
 flair = ["flair>=0.13", "huggingface-hub>=0.20"]
 transformers = ["transformers>=4.36", "torch>=2"]
 morpheus = ["betacode>=1.0"]
-embeddings = ["gensim>=4.3"]
+gensim = ["gensim>=4.3"]
+# deprecated (extra.embeddings): the old name of the gensim extra
+embeddings = ["seflag[gensim]"]
 test = ["pytest>=8"]
-all = ["seflag[hf,flair,transformers,morpheus,embeddings]"]
+all = ["seflag[hf,flair,transformers,morpheus,gensim]"]
 
 [project.scripts]
 seflag = "seflag.cli:main"

@@ -38,8 +38,13 @@ class StrEnum(str, Enum):
 
 def auto_to_none(value: Any) -> Any:
     """Before-validator for optional enum fields: the old spelling ``"auto"`` means "not set" (determined
-    automatically)."""
-    return None if value == "auto" else value
+    automatically). Deprecated (option.auto)."""
+    if value != "auto":
+        return value
+    from seflag import deprecations
+
+    deprecations.warn("option.auto")
+    return None
 
 
 # --- evaluation -----------------------------------------------------------------------------------------------

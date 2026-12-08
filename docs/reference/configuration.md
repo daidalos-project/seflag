@@ -76,7 +76,7 @@ options:                     # how predictions are compared with the gold standa
    :model-signature-prefix: morpheus
 .. autopydantic_model:: seflag.backends.lamon.LamonBackend.Config
    :model-signature-prefix: lamon
-.. autopydantic_model:: seflag.backends.embeddings.GensimBackend.Config
+.. autopydantic_model:: seflag.backends.gensim.GensimBackend.Config
    :model-signature-prefix: gensim
 ```
 

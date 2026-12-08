@@ -58,7 +58,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
-      - run: pip install ".[test,hf,morpheus,embeddings]"
+      - run: pip install ".[test,hf,morpheus,gensim]"
       - run: pytest -q -m "not models"   # the regression tests against real models run in parallel, in "models"
 
   models:
@@ -79,7 +79,7 @@ jobs:
             ~/.cache/huggingface/hub
           key: model-downloads-${{ hashFiles('src/seflag/examples/*.yaml') }}
           restore-keys: model-downloads-
-      - run: pip install ".[test,hf,morpheus,embeddings]"
+      - run: pip install ".[test,hf,morpheus,gensim]"
       - run: pytest -q -m models
 
   ml:

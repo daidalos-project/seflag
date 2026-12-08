@@ -289,10 +289,10 @@ flair (`src/seflag/tests/test_backends.py`), so that the tests run in CI.
 ### Word embedding models
 
 The word embedding tasks need vectors, not annotations. Their backends subclass
-{class}`seflag.backends.embeddings.EmbeddingBackend` and implement `supports_subwords`, `key()` (the vocabulary entry
+{class}`seflag.backends.base.EmbeddingBackend` and implement `supports_subwords`, `key()` (the vocabulary entry
 a word maps to, or `None`), `vector()` and `neighbours()`; `similarity()` is computed from the vectors. Implement
 `vocabulary()` too, so that `seflag inspect-encoding --model` can show the model's spelling conventions. The
-`gensim` backend in `src/seflag/backends/embeddings.py` is the reference. Embedding backends cannot run in a
+`gensim` backend in `src/seflag/backends/gensim.py` is the reference. Embedding backends cannot run in a
 separate environment yet.
 
 ### Contributing a backend to SEFLAG

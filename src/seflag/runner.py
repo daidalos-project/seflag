@@ -17,7 +17,7 @@ from seflag import provenance
 from seflag.components import build_backend, build_dataset, build_task
 from seflag.config import EvaluationConfig
 from seflag.backends.base import check_predictions
-from seflag.backends.embeddings import EmbeddingBackend
+from seflag.backends.base import EmbeddingBackend
 from seflag.data.lexical import LexicalDataset
 from seflag.errors import ConfigError, DataError
 from seflag.tasks.base import LexicalTask

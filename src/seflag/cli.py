@@ -159,7 +159,7 @@ def _inspect_targets(path: str, with_model: bool) -> list[tuple[str, str, object
 def _cmd_inspect_encoding(args: argparse.Namespace) -> int:
     import json
 
-    from seflag.backends.embeddings import EmbeddingBackend
+    from seflag.backends.base import EmbeddingBackend
     from seflag.encoding import analyse, inspect_dataset
 
     report: list[dict] = []

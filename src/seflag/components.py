@@ -54,7 +54,7 @@ def build_dataset(config: EvaluationConfig) -> Any:
 def build_backend(config: EvaluationConfig) -> Any:
     """The configuration's model: a :class:`seflag.backends.base.Backend`, an embedding backend, or a backend that
     runs in another environment if ``model.launcher`` is set."""
-    from seflag.backends.embeddings import EmbeddingBackend
+    from seflag.backends.base import EmbeddingBackend
 
     component: type = registry.get(ComponentKind.BACKENDS, config.model.backend)
     params = validate_component_params(component, config.model.params, "model")  # validate before launching

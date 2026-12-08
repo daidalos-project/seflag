@@ -34,7 +34,7 @@ BUILTINS: dict[str, dict[str, str]] = {
         "flair": "seflag.backends.flair:FlairBackend",
         "morpheus": "seflag.backends.morpheus:MorpheusBackend",
         "lamon": "seflag.backends.lamon:LamonBackend",
-        "gensim": "seflag.backends.embeddings:GensimBackend",
+        "gensim": "seflag.backends.gensim:GensimBackend",
     },
     "tasks": {
         "lemmatization": "seflag.tasks.lemmatization:LemmatizationTask",

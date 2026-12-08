@@ -70,10 +70,12 @@
 .. autofunction:: seflag.normalization.get_pipeline
 ```
 
-## Base class for models
+## Base classes for models
 
 ```{eval-rst}
 .. autoclass:: seflag.backends.base.Backend
    :members: predict, label_inventory, metadata
+.. autoclass:: seflag.backends.base.EmbeddingBackend
+   :members: supports_subwords, key, in_vocabulary, vector, neighbours, similarity, vocabulary, metadata
 .. autofunction:: seflag.backends.base.check_predictions
 ```

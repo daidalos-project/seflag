@@ -72,7 +72,7 @@ def test_word_retrieval_and_vocabulary_options(files):
 
 
 def test_case_insensitive_lookup(files):
-    from seflag.backends.embeddings import GensimBackend
+    from seflag.backends.gensim import GensimBackend
 
     config = load_config({"language": "la", "task": "word_similarity",
                           "dataset": {"source": "word_pairs", "path": "pairs.tsv", "format": "tsv"},

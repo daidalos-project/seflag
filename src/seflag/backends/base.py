@@ -3,6 +3,7 @@ from __future__ import annotations
 from abc import ABC, abstractmethod
 from typing import Any, ClassVar
 
+import numpy as np
 from pydantic import BaseModel, ConfigDict
 from spacy.tokens import Doc
 
@@ -60,3 +61,50 @@ def check_predictions(sentences: list[list[str]], predicted: list[Doc], backend:
             f"Backend '{backend}' changed the tokens of sentence {number}: {len(words)} tokens given, {len(tokens)} "
             f"returned; first difference at token {position + 1}: expected {expected}, found {found}. Backends must "
             "return exactly the given tokens, so that predictions align with the gold standard.")
+
+
+class EmbeddingBackend(ABC):
+    """Type-level models: one vector per word form (or lemma)."""
+
+    class Config(BaseModel):
+        model_config = ConfigDict(extra="forbid")
+
+    description: ClassVar[str] = ""
+
+    def __init__(self, config: Any, evaluation: EvaluationConfig):
+        self.config = config
+        self.evaluation = evaluation
+
+    @property
+    @abstractmethod
+    def supports_subwords(self) -> bool:
+        """Whether vectors can be built for words outside the vocabulary (e.g. fastText character n-grams)."""
+
+    @abstractmethod
+    def key(self, word: str) -> str | None:
+        """The vocabulary entry a word maps to (e.g. ignoring case), or None if it is not in the vocabulary."""
+
+    def in_vocabulary(self, word: str) -> bool:
+        return self.key(word) is not None
+
+    @abstractmethod
+    def vector(self, word: str, subwords: bool = False) -> np.ndarray | None:
+        """The word's vector; None if it is not in the vocabulary (and subwords are not used or not available)."""
+
+    @abstractmethod
+    def neighbours(self, word: str, k: int, subwords: bool = False) -> list[str]:
+        """The vocabulary entries of the k nearest words by cosine similarity, excluding the word itself."""
+
+    def similarity(self, word1: str, word2: str, subwords: bool = False) -> float | None:
+        v1, v2 = self.vector(word1, subwords), self.vector(word2, subwords)
+        if v1 is None or v2 is None:
+            return None
+        norm: float = float(np.linalg.norm(v1) * np.linalg.norm(v2))
+        return float(np.dot(v1, v2) / norm) if norm else 0.0
+
+    def metadata(self) -> dict[str, Any]:
+        return {}
+
+    def vocabulary(self) -> list[str] | None:
+        """The vocabulary entries, for inspecting their encoding (``seflag inspect-encoding``); None if unknown."""
+        return None
