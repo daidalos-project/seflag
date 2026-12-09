@@ -7,8 +7,9 @@ the gold standard. SEFLAG runs it without you having to deal with the formats an
 platforms. Every result is saved together with everything needed to reproduce it: the resolved configuration,
 package and model versions, and a fingerprint of the data.
 
-* **Tasks:** lemmatization, POS tagging, morphological features, dependency parsing (CoNLL 2018 metrics), named
-  entity recognition, and word embeddings (similarity, neighbour retrieval, synonym selection).
+* **Tasks:** lemmatization, POS tagging, morphological features, dependency parsing (CoNLL 2018 metrics, or
+  spaCy's as on model cards), named entity recognition, and word embeddings (similarity, neighbour retrieval,
+  synonym selection).
 * **Models:** spaCy pipelines (e.g. LatinCy, greCy), Hugging Face transformers, Flair, the Morpheus morphological
   analyser, the Lamon Latin tagger, and fastText/word2vec embeddings via gensim.
 * **Data:** CoNLL-U and CoNLL-style column files, local or in any Hugging Face Hub repository, Hub datasets, and

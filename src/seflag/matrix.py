@@ -255,9 +255,11 @@ def _lookup(values: dict[str, Any], metric: str) -> Any:
 
 
 def _headline(result: EvaluationResult) -> str | None:
-    metric: str | None = getattr(registry.get(ComponentKind.TASKS, result.task), "primary_metric", None)
-    if metric is not None and _lookup(result.metrics, metric) is not None:
-        return metric
+    primary: str | tuple[str, ...] | None = getattr(registry.get(ComponentKind.TASKS, result.task),
+                                                     "primary_metric", None)
+    for metric in ((primary,) if isinstance(primary, str) else primary or ()):
+        if _lookup(result.metrics, metric) is not None:
+            return metric
     return next((k for k, v in result.metrics.items() if isinstance(v, float)), None)
 
 

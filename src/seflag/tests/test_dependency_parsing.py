@@ -4,6 +4,7 @@ from spacy.vocab import Vocab
 
 from seflag import load_config, registry, run
 from seflag.backends.base import Backend
+from seflag.enums import Layer
 from seflag.errors import DataError, NotApplicableError
 from seflag.tasks.dependency_parsing import tree_problems
 
@@ -124,3 +125,139 @@ def test_metric_selection_reduces_required_layers(evaluate, tmp_path):
     assert m["las"] == 1.0 and "mlas" not in m
     with pytest.raises(NotApplicableError, match="needs gold lemmas, morphological features and UPOS tags"):
         evaluate(words)  # MLAS needs UPOS and features, BLEX lemmas
+
+
+# --- cross-check with spaCy's scorer (spacy.pipeline.dep_parser.parser_score), which produces the dep_uas, dep_las
+# and dep_las_per_type of spaCy pipelines' meta.json and model cards; see docs/background/dependency-metrics.md
+
+SPACY_LABELS = ["nsubj", "obj", "obl", "obl:arg", "nmod", "amod", "advmod", "case", "det", "cc", "conj", "punct"]
+
+
+def random_parses(seed: int, sentences: int = 60, punct_like_gold: bool = True) -> tuple[list[Doc], list[Doc]]:
+    """Gold trees and imperfect predictions; with punct_like_gold, a word is labelled punct exactly if its gold label
+    is punct, otherwise any word may be predicted as punct or not."""
+    import random
+
+    rng = random.Random(seed)
+    vocab = Vocab()
+    gold, predicted = [], []
+    for _ in range(sentences):
+        n = rng.randint(2, 12)
+        words = [f"w{i}" for i in range(n)]
+        root = rng.randrange(n)
+        heads = [root if i == root else rng.choice([j for j in range(n) if j != i]) for i in range(n)]
+        deps = ["root" if i == root else rng.choice(SPACY_LABELS) for i in range(n)]
+        p_heads = [h if rng.random() < 0.7 else rng.randrange(n) for h in heads]
+        keep = ("punct", "root") if punct_like_gold else ("root",)
+        p_deps = [d if d in keep or rng.random() < 0.7 else
+                  rng.choice([x for x in SPACY_LABELS if x != "punct" or not punct_like_gold]) for d in deps]
+        gold.append(Doc(vocab, words=words, heads=heads, deps=deps))
+        predicted.append(Doc(vocab, words=words, heads=p_heads, deps=p_deps))
+    return gold, predicted
+
+
+def seflag_and_spacy(gold: list[Doc], predicted: list[Doc], **task) -> tuple[dict, dict]:
+    from spacy.pipeline.dep_parser import parser_score
+    from spacy.training import Example
+
+    from seflag.config import EvaluationOptions
+    from seflag.tasks.dependency_parsing import DependencyParsingTask
+
+    config = DependencyParsingTask.Config(**(task or {"metrics": ["uas", "las"], "deprel_subtypes": "keep",
+                                                       "exclude_deprels": ["punct"]}))
+    ours = DependencyParsingTask(config, EvaluationOptions()).evaluate(gold, predicted).metrics
+    return ours, parser_score([Example(p, g) for g, p in zip(gold, predicted, strict=True)])
+
+
+@pytest.mark.parametrize("seed", [1, 2, 3])
+def test_matches_spacy_scorer_when_configured_like_it(seed):
+    # without punctuation and with subtypes kept, the two independent implementations give the same numbers
+    ours, spacy_scores = seflag_and_spacy(*random_parses(seed))
+    assert ours["uas"] == pytest.approx(spacy_scores["dep_uas"])
+    assert ours["las"] == pytest.approx(spacy_scores["dep_las"])
+    per_type = spacy_scores["dep_las_per_type"]
+    assert set(per_type) == set(ours["per_deprel"])
+    for label, scores in per_type.items():
+        for key in ("p", "r", "f"):
+            name = {"p": "precision", "r": "recall", "f": "f1"}[key]
+            assert ours["per_deprel"][label][name] == pytest.approx(scores[key]), (label, key)
+
+
+def test_spacy_excludes_punctuation_by_the_predicted_label_too():
+    # the one case the configuration above cannot reproduce: a word predicted as punct that is not punct in the gold
+    # data. SEFLAG scores it as an error (it excludes by the gold label only); spaCy drops it from the predictions,
+    # so its recall falls but its precision does not, and UAS and LAS become F-scores rather than accuracies.
+    vocab = Vocab()
+    words = ["Puer", "venit", "."]
+    gold = [Doc(vocab, words=words, heads=[1, 1, 1], deps=["nsubj", "root", "punct"])]
+    predicted = [Doc(vocab, words=words, heads=[1, 1, 1], deps=["punct", "root", "punct"])]
+    ours, spacy_scores = seflag_and_spacy(gold, predicted)
+    assert ours["uas"] == 1.0 and ours["las"] == pytest.approx(1 / 2)
+    assert spacy_scores["dep_uas"] == pytest.approx(2 / 3)  # precision 1/1, recall 1/2
+    assert spacy_scores["dep_las"] == pytest.approx(2 / 3)
+
+
+@pytest.mark.parametrize("seed", [1, 2, 3])
+@pytest.mark.parametrize("punct_like_gold", [True, False])
+def test_spacy_scoring_equals_spacy_in_every_case(seed, punct_like_gold):
+    ours, spacy_scores = seflag_and_spacy(*random_parses(seed, punct_like_gold=punct_like_gold), scoring="spacy")
+    for key in ("dep_uas", "dep_las"):
+        assert ours[key] == pytest.approx(spacy_scores[key])
+    assert set(ours["dep_las_per_type"]) == set(spacy_scores["dep_las_per_type"])
+    for label, scores in spacy_scores["dep_las_per_type"].items():
+        assert ours["dep_las_per_type"][label] == pytest.approx(scores), label
+    assert "las" not in ours and 0 < ours["dep_las"] < ours["dep_uas"] < 1
+
+
+def test_spacy_scoring_in_the_case_the_configuration_cannot_reproduce():
+    vocab = Vocab()
+    words = ["Puer", "venit", "."]
+    gold = [Doc(vocab, words=words, heads=[1, 1, 1], deps=["nsubj", "root", "punct"])]
+    predicted = [Doc(vocab, words=words, heads=[1, 1, 1], deps=["punct", "ROOT", "punct"])]  # spaCy's ROOT label
+    ours, spacy_scores = seflag_and_spacy(gold, predicted, scoring="spacy")
+    assert ours["dep_uas"] == ours["dep_las"] == pytest.approx(2 / 3) == spacy_scores["dep_las"]
+    assert ours["scored"] == 2 and ours["excluded"] == 1
+
+
+def test_spacy_scoring_through_a_run(evaluate):
+    m = evaluate(scoring="spacy").metrics
+    # punct left out; obl vs obl:lmod is an error, because spaCy compares full labels
+    assert m["dep_uas"] == 1.0 and m["dep_las"] == pytest.approx(3 / 4)
+    assert m["dep_las_per_type"]["obl:lmod"]["r"] == 0
+    words = [r if i != 3 else (r[0], "OBL:LMOD", *r[2:]) for i, r in enumerate(BASE)]
+    assert evaluate(words, scoring="spacy").metrics["dep_las"] == 1.0  # labels are compared lowercased
+    mapped = [r if i != 0 else (r[0], "subj", *r[2:]) for i, r in enumerate(BASE)]
+    assert evaluate(mapped, scoring="spacy", predicted_deprels={"subj": "nsubj"}).metrics["dep_las"] == \
+        pytest.approx(3 / 4)
+
+
+def test_spacy_scoring_needs_and_checks_only_the_parse(evaluate):
+    from seflag.config import EvaluationOptions
+    from seflag.tasks.dependency_parsing import DependencyParsingTask
+
+    task = DependencyParsingTask(DependencyParsingTask.Config(scoring="spacy"), EvaluationOptions())
+    assert task.required_layers == task.predicted_layers == {Layer.DEPENDENCIES}
+    no_lemmas = [(h, d, u, f, "") for h, d, u, f, _ in BASE]
+    assert evaluate(no_lemmas, scoring="spacy").metrics["dep_las"] == pytest.approx(3 / 4)
+
+
+@pytest.mark.parametrize("option", [{"metrics": ["uas"]}, {"deprel_subtypes": "keep"},
+                                    {"exclude_deprels": ["punct"]}, {"predicted_feature_names": {"a": "b"}}])
+def test_spacy_scoring_rejects_options_it_ignores(option):
+    from seflag.tasks.dependency_parsing import DependencyParsingTask
+
+    with pytest.raises(ValueError, match="cannot be changed with scoring: spacy"):
+        DependencyParsingTask.Config(scoring="spacy", **option)
+    # a stored configuration (all fields written out, e.g. in a result file) can be loaded again
+    stored = DependencyParsingTask.Config(scoring="spacy").model_dump(mode="json")
+    assert DependencyParsingTask.Config(**stored).scoring == "spacy"
+
+
+def test_matrix_headline_follows_the_scoring():
+    from types import SimpleNamespace
+
+    from seflag.matrix import _headline
+
+    assert _headline(SimpleNamespace(task="dependency_parsing", metrics={"uas": 0.9, "las": 0.8})) == "las"
+    assert _headline(SimpleNamespace(task="dependency_parsing",
+                                     metrics={"dep_uas": 0.9, "dep_las": 0.8, "sentences": 3})) == "dep_las"

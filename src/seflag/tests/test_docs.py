@@ -63,6 +63,15 @@ def check_commands(page: str) -> None:
                 parser.parse_args(words[1:])  # exits on unknown commands or options
 
 
+def test_dependency_metrics_page(conllu_dir):
+    page = "../background/dependency-metrics.md"
+    check_configurations(page, conllu_dir)
+    (block,) = blocks(page, "yaml")
+    task = yaml.safe_load(block)["task"]
+    # the configuration the page shows is the one tested against spaCy's scorer in test_dependency_parsing.py
+    assert task == {"type": "dependency_parsing", "scoring": "spacy"}
+
+
 @pytest.mark.parametrize("page", ["adding-datasets.md", "adding-models.md", "adding-tasks.md"])
 def test_python_blocks_compile(page):
     for code in blocks(page, "python"):

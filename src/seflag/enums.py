@@ -187,6 +187,13 @@ class ParsingMetric(StrEnum):
     BLEX = "blex"
 
 
+class ParsingScoring(StrEnum):
+    """How dependency parses are scored: the CoNLL 2018 definitions, or those of spaCy's parser scorer."""
+
+    CONLL18 = "conll18"
+    SPACY = "spacy"
+
+
 class DeprelSubtypes(StrEnum):
     """Whether relation subtypes count (``obl:arg``) or are reduced to the universal relation (``obl``)."""
 

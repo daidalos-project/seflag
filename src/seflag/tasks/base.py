@@ -28,8 +28,9 @@ class Task(ABC):
         model_config = ConfigDict(extra="forbid")
 
     description: ClassVar[str] = ""
-    # headline metric, e.g. for the tables of evaluation matrices; None: the first numeric metric
-    primary_metric: ClassVar[str | None] = None
+    # headline metric, e.g. for the tables of evaluation matrices; None: the first numeric metric. A tuple names
+    # alternatives for tasks whose options change the metrics: the first one the result has is used
+    primary_metric: ClassVar[str | tuple[str, ...] | None] = None
 
     def __init__(self, config: Any, options: EvaluationOptions):
         self.config = config

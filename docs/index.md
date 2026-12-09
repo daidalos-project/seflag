@@ -21,6 +21,8 @@ Where to start:
 * **Evaluating your own model or another NLP tool?** {doc}`guides/adding-models` shows which models work without
   code, and how to write a backend for the others.
 * **Measuring something SEFLAG does not measure yet?** {doc}`guides/adding-tasks` shows how to write a task.
+* **Comparing parsing scores with a model card?** {doc}`background/dependency-metrics` explains how SEFLAG's
+  scores differ from spaCy's and how to compute spaCy's with SEFLAG.
 * **Looking up an option?** The {doc}`reference/configuration` lists every option of every built-in component.
 
 ```{toctree}
@@ -44,6 +46,7 @@ guides/adding-tasks
 :caption: Background
 
 background/encoding
+background/dependency-metrics
 ```
 
 ```{toctree}
