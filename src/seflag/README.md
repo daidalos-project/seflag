@@ -91,6 +91,11 @@ print(result.metrics["accuracy"], result.by_subset)
 Relative paths of datasets and models are resolved against the directory of the configuration file; results are
 written to `output.dir` (default `seflag_results`) relative to the current working directory.
 
+Result files can be shared safely: they contain no local paths. Absolute paths, paths in the home directory and
+`file:` URLs (of datasets, models, the output directory, or in error messages) are written as `<local>/<name>`;
+paths relative to the configuration file and URLs stay as they are. `seflag` shows the full paths on the command
+line, and the `EvaluationResult` that `run()` returns keeps them.
+
 ## Example configurations
 
 The package ships about 20 ready-to-run configurations for the evaluations behind SEFLAG's published results

@@ -42,10 +42,12 @@ class EvaluationResult:
     timings: dict[str, float] = field(default_factory=dict)
     path: Path | None = None  # where the result was saved, if at all
 
-    def to_dict(self) -> dict[str, Any]:
+    def to_dict(self, local_paths: set[str] | None = None) -> dict[str, Any]:
+        """The result as written to its file: without local paths (see :func:`seflag.provenance.public`); the paths
+        left out are added to ``local_paths``."""
         data: dict[str, Any] = {"format_version": RESULT_FORMAT_VERSION, **asdict(self)}
         data.pop("path")
-        return data
+        return provenance.public(data, local_paths)
 
     @classmethod
     def load(cls, path: str | Path) -> EvaluationResult:
@@ -67,7 +69,10 @@ class EvaluationResult:
 
     def save(self, path: Path) -> Path:
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(self.to_dict(), ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+        local_paths: set[str] = set()
+        data: dict[str, Any] = self.to_dict(local_paths)
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+        provenance.log_local_paths(local_paths, path)
         self.path = path
         return path
 

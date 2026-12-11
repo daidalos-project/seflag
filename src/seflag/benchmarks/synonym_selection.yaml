@@ -1,0 +1,77 @@
+# SEFLAG benchmark: synonym selection (accuracy of picking the synonym among four candidates)
+# One of the evaluation matrices whose results are listed in the repository README and in the documentation
+# (docs/results). Each model is evaluated under the conditions that suit it best (see the comments), so that the
+# scores show what the model can do. Run with: seflag run synonym_selection.yaml
+name: benchmark-synonym-selection
+language: la
+task:
+  type: synonym_selection
+  oov: skip                      # items whose target or synonym is unknown are skipped (coverage is reported)
+  missing_candidates: skip_item  # also items with an unknown distractor
+matrix:
+  datasets:
+    - label: LASLA synonyms (Latin)
+      dataset:
+        source: word_choices
+        url: https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content
+        checksum: md5:6c0d8edd89abbf9db10654579e59f567
+        target_column: 0
+        choices_start: 1   # synonym, then three distractors
+        answer: 0
+  models:
+    - label: fastText CBOW 100 (LASLA lemmas)
+      model:
+        backend: gensim
+        url: https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-100-CBOW-win10-min5.vec
+        checksum: sha256:1ebf26e1565d5f274e3c11330f1bbd5103750de2008576d0b387c7305efcfaa5
+        format: word2vec_text
+    - label: fastText skip-gram 100 (LASLA lemmas)
+      model:
+        backend: gensim
+        url: https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-100-SKIP-win5-min5.vec
+        checksum: sha256:4252e2d9ce4ea9e89a469f27db88f4a90a02fade998e7a038c4cd05590147f9c
+        format: word2vec_text
+    - label: fastText CBOW 300 (LASLA lemmas)
+      model:
+        backend: gensim
+        url: https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-300-CBOW-win10-min5.vec
+        checksum: sha256:56354ce18d2874799f18185f025549787c677ded75668c36fe390951c7f05912
+        format: word2vec_text
+    - label: fastText skip-gram 300 (LASLA lemmas)
+      model:
+        backend: gensim
+        url: https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-300-SKIP-win5-min5.vec
+        checksum: sha256:ebe036f0442bfaded636313dd4d2173d2293daa29e8ccbd77a65429042f0050b
+        format: word2vec_text
+    - label: word2vec CBOW 100 (LASLA lemmas)
+      model:
+        backend: gensim
+        url: https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-100-nocase-w5-CBOW.bin
+        checksum: sha256:0d2c62b22fc0412ab9527cd3234183feef984169da11cb7310cbe73ac63aa8b0
+        format: word2vec
+    - label: word2vec skip-gram 100 (LASLA lemmas)
+      model:
+        backend: gensim
+        url: https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-100-nocase-w10-SKIP.bin
+        checksum: sha256:44f9d63723d1eec2650f1b8dfb82db81abf42013aea28cda1169d20480784ee1
+        format: word2vec
+    - label: word2vec CBOW 300 (LASLA lemmas)
+      model:
+        backend: gensim
+        url: https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-300-nocase-w5-CBOW.bin
+        checksum: sha256:4fa5f6cc27066eb6f42eac64ae6917e2c66b9c44a2f9dcd798c6fdd4328b2b36
+        format: word2vec
+    - label: word2vec skip-gram 300 (LASLA lemmas)
+      model:
+        backend: gensim
+        url: https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-300-nocase-w10-SKIP.bin
+        checksum: sha256:1a7b1874610affe20f447ed4712776a2b8b600950096512af7a79fb65f6729a2
+        format: word2vec
+    - label: fastText skip-gram 100 (Opera Maiora lemmas)
+      model:
+        backend: gensim
+        url: https://embeddings.lila-erc.eu/samples/download/OperaMaiora/opera-maiora-lemmas_skip_100.vec
+        checksum: sha256:05f4a8ce4561370c0737c908a270e6242dbbe4b5c08aaa5523d157c99c7f8767
+        format: word2vec_text
+  table:
+    digits: 4

@@ -23,6 +23,8 @@ Where to start:
 * **Measuring something SEFLAG does not measure yet?** {doc}`guides/adding-tasks` shows how to write a task.
 * **Comparing parsing scores with a model card?** {doc}`background/dependency-metrics` explains how SEFLAG's
   scores differ from spaCy's and how to compute spaCy's with SEFLAG.
+* **Looking for the scores of a model?** The {doc}`results/index` list all models SEFLAG supports on all
+  benchmarks that fit them.
 * **Looking up an option?** The {doc}`reference/configuration` lists every option of every built-in component.
 
 ```{toctree}
@@ -47,6 +49,13 @@ guides/adding-tasks
 
 background/encoding
 background/dependency-metrics
+```
+
+```{toctree}
+:hidden:
+:caption: Results
+
+results/index
 ```
 
 ```{toctree}

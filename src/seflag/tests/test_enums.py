@@ -126,6 +126,7 @@ def test_matrix_entries_accept_typed_configs(conllu_dir, fake_backend):
     assert matrix.source["matrix"]["models"][0]["task"] == {"tagset": "upos"}  # stored as plain values
 
 
-@pytest.mark.parametrize("path", sorted(EXAMPLES.glob("*.yaml")), ids=lambda p: p.name)
+@pytest.mark.parametrize("path", sorted([*EXAMPLES.glob("*.yaml"), *(EXAMPLES.parent / "benchmarks").glob("*.yaml")]),
+                         ids=lambda p: f"{p.parent.name}/{p.name}")
 def test_example_configurations_are_valid(path):
     (load_matrix if is_matrix(path) else load_config)(path)

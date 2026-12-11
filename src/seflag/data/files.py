@@ -42,7 +42,16 @@ def file_key(path: Path, relative_to: Path) -> str:
 
 
 def file_hashes(files: list[Path], relative_to: Path) -> dict[str, str]:
-    return {file_key(p, relative_to): hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
+    """SHA-256 of each file, keyed by its path relative to ``relative_to``; files outside of it (which would need
+    '..' or an absolute path, and so reveal the local directory layout) are keyed relative to their common directory."""
+    keys: list[str] = [file_key(p, relative_to) for p in files]
+    if any(k == ".." or k.startswith("../") or Path(k).is_absolute() for k in keys):
+        try:
+            common: Path = Path(os.path.commonpath([p.resolve().parent for p in files]))
+            keys = [p.resolve().relative_to(common).as_posix() for p in files]
+        except ValueError:  # files on several drives (Windows)
+            keys = [p.name for p in files]
+    return {key: hashlib.sha256(p.read_bytes()).hexdigest() for key, p in zip(keys, files, strict=True)}
 
 
 class FileSource(BaseModel):

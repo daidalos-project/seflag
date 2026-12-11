@@ -1,0 +1,4425 @@
+{
+ "date": "2026-12-10",
+ "benchmarks": {
+  "dependency_parsing": {
+   "timestamp": "2026-12-10T10:13:02+0000",
+   "seflag_version": "1.1.0",
+   "cells": [
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy sm",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "uas": 0.7502558486094404,
+      "las": 0.6953336804495753,
+      "clas": 0.6412294936657076,
+      "mlas": 0.34767015314123634,
+      "blex": 0.5951098444041402
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.5214044706874736,
+      "la_ittb-ud-test": 0.8122109778165002,
+      "la_llct-ud-test": 0.8538145271813613,
+      "la_perseus-ud-test": 0.5844736361977741,
+      "la_proiel-ud-test": 0.6458022851465475,
+      "la_udante-ud-test": 0.539845376152245
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_sm/resolve/c433837a66f74643ba49bf853b87927954c7d701/la_core_web_sm-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_sm/blob/c433837a66f74643ba49bf853b87927954c7d701/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_sm",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:13:15+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy md",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "uas": 0.7820798247661453,
+      "las": 0.7338546061726844,
+      "clas": 0.6860792245928907,
+      "mlas": 0.3818578831002594,
+      "blex": 0.6344949380865351
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.5633171657528468,
+      "la_ittb-ud-test": 0.8185443334897125,
+      "la_llct-ud-test": 0.909755388512812,
+      "la_perseus-ud-test": 0.6278051450465244,
+      "la_proiel-ud-test": 0.6961180895607125,
+      "la_udante-ud-test": 0.5975319655069878
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_md/resolve/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/la_core_web_md-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_md/blob/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_md",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:13:31+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy lg",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "uas": 0.8096665888647503,
+      "las": 0.7659748280876888,
+      "clas": 0.7252302176976861,
+      "mlas": 0.4146792003612331,
+      "blex": 0.6736450337287742
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.6617988190636862,
+      "la_ittb-ud-test": 0.8408618725286509,
+      "la_llct-ud-test": 0.9191411603471905,
+      "la_perseus-ud-test": 0.6533479292099982,
+      "la_proiel-ud-test": 0.7274856291249734,
+      "la_udante-ud-test": 0.6046684507879869
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_lg/resolve/eef57207424f80d2e3806315bdc08554f432f740/la_core_web_lg-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_lg/blob/eef57207424f80d2e3806315bdc08554f432f740/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_lg",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:14:24+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy trf",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "uas": 0.8723450096055443,
+      "las": 0.8323697865235111,
+      "clas": 0.8005659642239523,
+      "mlas": 0.47765193200226935,
+      "blex": 0.7446804147670182
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.725221425558836,
+      "la_ittb-ud-test": 0.8951812881174184,
+      "la_llct-ud-test": 0.9443913783795008,
+      "la_perseus-ud-test": 0.7658274037584383,
+      "la_proiel-ud-test": 0.7963948619686324,
+      "la_udante-ud-test": 0.7355040142729705
+     },
+     "model_version": "3.9.9",
+     "model_source": "https://huggingface.co/latincy/la_core_web_trf/resolve/8e4accad1fd30bc962703d00ac3e7c0374125af0/la_core_web_trf-3.9.9-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_trf/blob/8e4accad1fd30bc962703d00ac3e7c0374125af0/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_trf",
+      "version": "3.9.9",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:34:58+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "odyCy",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy sm",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy md",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy lg",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy trf",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "uas": 0.6362984378852059,
+      "las": 0.5007956251820973,
+      "clas": 0.4415575332645604,
+      "mlas": 0.18348399279632122,
+      "blex": 0.3861661392128407
+     },
+     "by_subset": {
+      "grc_perseus": 0.39844458227968893,
+      "grc_proiel": 0.6434580141204747,
+      "grc_ptnk": 0.5245505509375604
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:35:17+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "uas": 0.7035343687666689,
+      "las": 0.572334655639974,
+      "clas": 0.5250026429855165,
+      "mlas": 0.22761391267575853,
+      "blex": 0.4655178489621877
+     },
+     "by_subset": {
+      "grc_perseus": 0.5027911637005582,
+      "grc_proiel": 0.6973862100045065,
+      "grc_ptnk": 0.5522907403827566
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:35:37+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "uas": 0.7619848046796208,
+      "las": 0.6359846702077591,
+      "clas": 0.6041504355832567,
+      "mlas": 0.2762589418514059,
+      "blex": 0.5247892910262767
+     },
+     "by_subset": {
+      "grc_perseus": 0.5847130111169426,
+      "grc_proiel": 0.7559711581793601,
+      "grc_ptnk": 0.5854436497196984
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:37:45+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "uas": 0.6280508303637464,
+      "las": 0.49694076514489344,
+      "clas": 0.4224455727898727,
+      "mlas": 0.15876052027543994,
+      "blex": 0.36965291785490717
+     },
+     "by_subset": {
+      "grc_perseus": 0.5532229591106446,
+      "grc_proiel": 0.45147964548595465,
+      "grc_ptnk": 0.4414266383143244
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:38:04+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "uas": 0.7185952172841167,
+      "las": 0.5951500481857505,
+      "clas": 0.5444274325537194,
+      "mlas": 0.23490488006617039,
+      "blex": 0.48269186772961653
+     },
+     "by_subset": {
+      "grc_perseus": 0.6759387375351877,
+      "grc_proiel": 0.5305693255220069,
+      "grc_ptnk": 0.5145950125652426
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:38:24+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "uas": 0.7884757614469172,
+      "las": 0.6780743629395549,
+      "clas": 0.6491548011503121,
+      "mlas": 0.32043908255593745,
+      "blex": 0.5601809637371116
+     },
+     "by_subset": {
+      "grc_perseus": 0.782384655756477,
+      "grc_proiel": 0.5884782935256121,
+      "grc_ptnk": 0.5820606997873574
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:40:30+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "odyCy",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "uas": 0.7808108653264304,
+      "las": 0.6904233622447836,
+      "clas": 0.6568436129263271,
+      "mlas": 0.41203115209023367,
+      "blex": 0.5315191119863933
+     },
+     "by_subset": {
+      "grc_perseus": 0.7106732191421347,
+      "grc_proiel": 0.7307345651194231,
+      "grc_ptnk": 0.5975256137637734
+     },
+     "model_version": "0.7.0",
+     "model_source": "https://huggingface.co/chcaa/grc_odycy_joint_trf/resolve/83046e93fa6b5dee122c3ca7cff1377512928143/grc_odycy_joint_trf-0.7.0-py3-none-any.whl",
+     "model_page": "https://huggingface.co/chcaa/grc_odycy_joint_trf/blob/83046e93fa6b5dee122c3ca7cff1377512928143/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_odycy_joint_trf",
+      "version": "0.7.0",
+      "spacy_version": ">=3.7.4,<3.8.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u2019"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:44:08+00:00"
+    }
+   ]
+  },
+  "lemmatization": {
+   "timestamp": "2026-12-10T08:39:22+0000",
+   "seflag_version": "1.1.0",
+   "cells": [
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy sm",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.9436427474609603
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.9656790383804302,
+      "la_ittb-ud-test": 0.977615441324308,
+      "la_llct-ud-test": 0.9542127588788156,
+      "la_perseus-ud-test": 0.8866995073891626,
+      "la_proiel-ud-test": 0.9163295720672769,
+      "la_udante-ud-test": 0.8933244127267321
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_sm/resolve/c433837a66f74643ba49bf853b87927954c7d701/la_core_web_sm-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_sm/blob/c433837a66f74643ba49bf853b87927954c7d701/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_sm",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {
+      "label_normalization": [
+       "strip_homonym_digits",
+       "v_to_u",
+       "j_to_i",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T08:39:35+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy md",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.9549752606388233
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.968209616195698,
+      "la_ittb-ud-test": 0.9798605991555526,
+      "la_llct-ud-test": 0.9688929551692589,
+      "la_perseus-ud-test": 0.9018427294289363,
+      "la_proiel-ud-test": 0.9393939393939394,
+      "la_udante-ud-test": 0.9158489443948855
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_md/resolve/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/la_core_web_md-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_md/blob/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_md",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {
+      "label_normalization": [
+       "strip_homonym_digits",
+       "v_to_u",
+       "j_to_i",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T08:39:49+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy lg",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.959985991505105
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.9755904681568959,
+      "la_ittb-ud-test": 0.9818376784397829,
+      "la_llct-ud-test": 0.9715961074607004,
+      "la_perseus-ud-test": 0.9140667761357416,
+      "la_proiel-ud-test": 0.9445035838478462,
+      "la_udante-ud-test": 0.9223907225691347
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_lg/resolve/eef57207424f80d2e3806315bdc08554f432f740/la_core_web_lg-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_lg/blob/eef57207424f80d2e3806315bdc08554f432f740/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_lg",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {
+      "label_normalization": [
+       "strip_homonym_digits",
+       "v_to_u",
+       "j_to_i",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T08:40:39+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy trf",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.9674302493691688
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.9771193589202868,
+      "la_ittb-ud-test": 0.9861269351920112,
+      "la_llct-ud-test": 0.9755468685020378,
+      "la_perseus-ud-test": 0.934592227695676,
+      "la_proiel-ud-test": 0.9528777233695267,
+      "la_udante-ud-test": 0.93978590544157
+     },
+     "model_version": "3.9.9",
+     "model_source": "https://huggingface.co/latincy/la_core_web_trf/resolve/8e4accad1fd30bc962703d00ac3e7c0374125af0/la_core_web_trf-3.9.9-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_trf/blob/8e4accad1fd30bc962703d00ac3e7c0374125af0/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_trf",
+      "version": "3.9.9",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {
+      "label_normalization": [
+       "strip_homonym_digits",
+       "v_to_u",
+       "j_to_i",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:01:26+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "Lamon",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.8641714783452017
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.8760544074230282,
+      "la_ittb-ud-test": 0.9152201595067355,
+      "la_llct-ud-test": 0.7797970556433502,
+      "la_perseus-ud-test": 0.9084108739281153,
+      "la_proiel-ud-test": 0.9046199701937406,
+      "la_udante-ud-test": 0.8065715135295867
+     },
+     "model_version": "lamonpy 0.2.0",
+     "model_source": "https://pypi.org/project/lamonpy/0.2.0/",
+     "model_page": "https://pypi.org/project/lamonpy/0.2.0/",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "lamon",
+      "lamonpy": "0.2.0",
+      "requirement": "lamonpy==0.2.0",
+      "environment_python": "3.8"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {
+      "label_normalization": [
+       "strip_homonym_digits",
+       "v_to_u",
+       "j_to_i",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:01:58+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "Morpheus",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.7324108080925997
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.7128848587094053,
+      "la_ittb-ud-test": 0.7724013135848804,
+      "la_llct-ud-test": 0.6534974631955419,
+      "la_perseus-ud-test": 0.8179164386060938,
+      "la_proiel-ud-test": 0.7587822014051522,
+      "la_udante-ud-test": 0.7149866190900981
+     },
+     "model_version": "1.0.3",
+     "model_source": "https://github.com/perseids-tools/morpheus-perseids/archive/refs/tags/v1.0.3.tar.gz",
+     "model_page": "https://github.com/perseids-tools/morpheus-perseids/tree/40e1fb16161c414082c8d892051690bc5a0b3ce3",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "morpheus",
+      "version": "1.0.3",
+      "source": "https://github.com/perseids-tools/morpheus-perseids/archive/refs/tags/v1.0.3.tar.gz",
+      "source_checksum": "sha256:4656cc0585046e47b909a6bbbe71225247b3ee3e1e1defb440f990a395a2c95b",
+      "language": "la"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {
+      "label_normalization": [
+       "strip_homonym_digits",
+       "v_to_u",
+       "j_to_i",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:02:08+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "odyCy",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy sm",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy md",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy lg",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy trf",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "Lamon",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "Morpheus",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.8776306057957373
+     },
+     "by_subset": {
+      "grc_perseus": 0.8996135311799227,
+      "grc_proiel": 0.8643533123028391,
+      "grc_ptnk": 0.85018364585347
+     },
+     "model_version": "1.0.3",
+     "model_source": "https://github.com/perseids-tools/morpheus-perseids/archive/refs/tags/v1.0.3.tar.gz",
+     "model_page": "https://github.com/perseids-tools/morpheus-perseids/tree/40e1fb16161c414082c8d892051690bc5a0b3ce3",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "morpheus",
+      "version": "1.0.3",
+      "source": "https://github.com/perseids-tools/morpheus-perseids/archive/refs/tags/v1.0.3.tar.gz",
+      "source_checksum": "sha256:4656cc0585046e47b909a6bbbe71225247b3ee3e1e1defb440f990a395a2c95b",
+      "language": "grc"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "label_normalization": [
+       "strip_homonym_digits",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:02:24+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.9147672516192653
+     },
+     "by_subset": {
+      "grc_perseus": 0.8973233455794647,
+      "grc_proiel": 0.9548595463421962,
+      "grc_ptnk": 0.8985115020297699
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ],
+      "label_normalization": [
+       "strip_homonym_digits",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:02:43+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.9255922364911809
+     },
+     "by_subset": {
+      "grc_perseus": 0.9095853809819171,
+      "grc_proiel": 0.9646237043713385,
+      "grc_ptnk": 0.9077904504156196
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ],
+      "label_normalization": [
+       "strip_homonym_digits",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:03:04+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.9147672516192653
+     },
+     "by_subset": {
+      "grc_perseus": 0.8973233455794647,
+      "grc_proiel": 0.9548595463421962,
+      "grc_ptnk": 0.8985115020297699
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ],
+      "label_normalization": [
+       "strip_homonym_digits",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:05:16+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.9147672516192653
+     },
+     "by_subset": {
+      "grc_perseus": 0.8973233455794647,
+      "grc_proiel": 0.9548595463421962,
+      "grc_ptnk": 0.8985115020297699
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ],
+      "label_normalization": [
+       "strip_homonym_digits",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:05:35+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.9255922364911809
+     },
+     "by_subset": {
+      "grc_perseus": 0.9095853809819171,
+      "grc_proiel": 0.9646237043713385,
+      "grc_ptnk": 0.9077904504156196
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ],
+      "label_normalization": [
+       "strip_homonym_digits",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:05:57+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.9147672516192653
+     },
+     "by_subset": {
+      "grc_perseus": 0.8973233455794647,
+      "grc_proiel": 0.9548595463421962,
+      "grc_ptnk": 0.8985115020297699
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ],
+      "label_normalization": [
+       "strip_homonym_digits",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:08:02+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "odyCy",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.905197337457137
+     },
+     "by_subset": {
+      "grc_perseus": 0.8545732143709146,
+      "grc_proiel": 0.9903860597866907,
+      "grc_ptnk": 0.8981248791803595
+     },
+     "model_version": "0.7.0",
+     "model_source": "https://huggingface.co/chcaa/grc_odycy_joint_trf/resolve/83046e93fa6b5dee122c3ca7cff1377512928143/grc_odycy_joint_trf-0.7.0-py3-none-any.whl",
+     "model_page": "https://huggingface.co/chcaa/grc_odycy_joint_trf/blob/83046e93fa6b5dee122c3ca7cff1377512928143/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_odycy_joint_trf",
+      "version": "0.7.0",
+      "spacy_version": ">=3.7.4,<3.8.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u2019"
+      ],
+      "label_normalization": [
+       "strip_homonym_digits",
+       "lowercase"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:11:32+00:00"
+    }
+   ]
+  },
+  "morphology_own_features": {
+   "timestamp": "2026-12-10T12:09:29+0000",
+   "seflag_version": "1.1.0",
+   "cells": [
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy sm",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.8358529184695764,
+      "pair_f1": 0.9073838548455287,
+      "macro_f1": 0.9084871935018156
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.797870097005483,
+      "la_ittb-ud-test": 0.9357951879900811,
+      "la_llct-ud-test": 0.9016155155945015,
+      "la_perseus-ud-test": 0.8128991060025543,
+      "la_proiel-ud-test": 0.6576538215882478,
+      "la_udante-ud-test": 0.7553523639607493
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_sm/resolve/c433837a66f74643ba49bf853b87927954c7d701/la_core_web_sm-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_sm/blob/c433837a66f74643ba49bf853b87927954c7d701/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_sm",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:09:41+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy md",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.863475591144945,
+      "pair_f1": 0.9334568875609549,
+      "macro_f1": 0.9400038804948492
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.8181147195276255,
+      "la_ittb-ud-test": 0.9440050934923933,
+      "la_llct-ud-test": 0.9291914116034719,
+      "la_perseus-ud-test": 0.8468345192483123,
+      "la_proiel-ud-test": 0.7067631821730183,
+      "la_udante-ud-test": 0.8088760035682426
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_md/resolve/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/la_core_web_md-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_md/blob/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_md",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:09:56+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy lg",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.8846706285796363,
+      "pair_f1": 0.9468676157298501,
+      "macro_f1": 0.9516870381537395
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.8622416701813581,
+      "la_ittb-ud-test": 0.9534213524562697,
+      "la_llct-ud-test": 0.9435192491382532,
+      "la_perseus-ud-test": 0.8657179346834519,
+      "la_proiel-ud-test": 0.7361436377829821,
+      "la_udante-ud-test": 0.8294677371394589
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_lg/resolve/eef57207424f80d2e3806315bdc08554f432f740/la_core_web_lg-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_lg/blob/eef57207424f80d2e3806315bdc08554f432f740/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_lg",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:10:47+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy trf",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.9163779018618597,
+      "pair_f1": 0.9661647912374312,
+      "macro_f1": 0.9678057701132414
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.8830662167861661,
+      "la_ittb-ud-test": 0.9804637758863347,
+      "la_llct-ud-test": 0.9616263133851074,
+      "la_perseus-ud-test": 0.9199051268016786,
+      "la_proiel-ud-test": 0.7664466680860124,
+      "la_udante-ud-test": 0.8943651501635445
+     },
+     "model_version": "3.9.9",
+     "model_source": "https://huggingface.co/latincy/la_core_web_trf/resolve/8e4accad1fd30bc962703d00ac3e7c0374125af0/la_core_web_trf-3.9.9-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_trf/blob/8e4accad1fd30bc962703d00ac3e7c0374125af0/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_trf",
+      "version": "3.9.9",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:30:40+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "Lamon",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.6785015350916567,
+      "pair_f1": 0.8338960537708064,
+      "macro_f1": 0.7841072653584404
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.6024884015183467,
+      "la_ittb-ud-test": 0.7787011594397159,
+      "la_llct-ud-test": 0.6064620623780057,
+      "la_perseus-ud-test": 0.8011311804415253,
+      "la_proiel-ud-test": 0.593002625789511,
+      "la_udante-ud-test": 0.6819803746654772
+     },
+     "model_version": "lamonpy 0.2.0",
+     "model_source": "https://pypi.org/project/lamonpy/0.2.0/",
+     "model_page": "https://pypi.org/project/lamonpy/0.2.0/",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "lamon",
+      "lamonpy": "0.2.0",
+      "requirement": "lamonpy==0.2.0",
+      "environment_python": "3.8"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Degree",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:31:17+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "odyCy",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy sm",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy md",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy lg",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy trf",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "Lamon",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.6407360093233824,
+      "pair_f1": 0.8258222407926938,
+      "macro_f1": 0.7316892455591001
+     },
+     "by_subset": {
+      "grc_perseus": 0.5219714681043943,
+      "grc_proiel": 0.8664563617245006,
+      "grc_ptnk": 0.590856369611444
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Definite",
+      "Degree",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Polarity",
+      "Poss",
+      "PronType",
+      "Reflex",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:31:36+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.6672942020215603,
+      "pair_f1": 0.8563911827433269,
+      "macro_f1": 0.7528574230948342
+     },
+     "by_subset": {
+      "grc_perseus": 0.5600935159120187,
+      "grc_proiel": 0.8992789544840019,
+      "grc_ptnk": 0.5859269282814614
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Definite",
+      "Degree",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Polarity",
+      "Poss",
+      "PronType",
+      "Reflex",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:31:56+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.7180125058831439,
+      "pair_f1": 0.8944066122184263,
+      "macro_f1": 0.7946815024120336
+     },
+     "by_subset": {
+      "grc_perseus": 0.6249821079249964,
+      "grc_proiel": 0.9333032897701667,
+      "grc_ptnk": 0.6294219988401315
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Definite",
+      "Degree",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Polarity",
+      "Poss",
+      "PronType",
+      "Reflex",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:33:49+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.7159281920258186,
+      "pair_f1": 0.8437865754700152,
+      "macro_f1": 0.714184212723717
+     },
+     "by_subset": {
+      "grc_perseus": 0.8147812395629562,
+      "grc_proiel": 0.6610334985729307,
+      "grc_ptnk": 0.5863135511308718
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Degree",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:34:08+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.766131020417311,
+      "pair_f1": 0.8984301821335647,
+      "macro_f1": 0.7781447800185243
+     },
+     "by_subset": {
+      "grc_perseus": 0.8827234123765447,
+      "grc_proiel": 0.7057232987832357,
+      "grc_ptnk": 0.6076744635607965
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Degree",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:34:29+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.8055536878908088,
+      "pair_f1": 0.9296246765201381,
+      "macro_f1": 0.8198507408250231
+     },
+     "by_subset": {
+      "grc_perseus": 0.9318192661863639,
+      "grc_proiel": 0.7341895748835812,
+      "grc_ptnk": 0.641600618596559
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Degree",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:36:36+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "odyCy",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.8247607521459468,
+      "pair_f1": 0.9278173326747544,
+      "macro_f1": 0.8451072866961885
+     },
+     "by_subset": {
+      "grc_perseus": 0.8933632329786726,
+      "grc_proiel": 0.9277452305843473,
+      "grc_ptnk": 0.5532572975062826
+     },
+     "model_version": "0.7.0",
+     "model_source": "https://huggingface.co/chcaa/grc_odycy_joint_trf/resolve/83046e93fa6b5dee122c3ca7cff1377512928143/grc_odycy_joint_trf-0.7.0-py3-none-any.whl",
+     "model_page": "https://huggingface.co/chcaa/grc_odycy_joint_trf/blob/83046e93fa6b5dee122c3ca7cff1377512928143/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_odycy_joint_trf",
+      "version": "0.7.0",
+      "spacy_version": ">=3.7.4,<3.8.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u2019"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "evaluated_features": [
+      "Aspect",
+      "Case",
+      "Definite",
+      "Degree",
+      "Gender",
+      "Mood",
+      "Number",
+      "Person",
+      "Polarity",
+      "Poss",
+      "PronType",
+      "Reflex",
+      "Tense",
+      "VerbForm",
+      "Voice"
+     ],
+     "timestamp": "2026-12-10T12:39:44+00:00"
+    }
+   ]
+  },
+  "morphology": {
+   "timestamp": "2026-12-10T09:41:35+0000",
+   "seflag_version": "1.1.0",
+   "cells": [
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy sm",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.6731062714329318,
+      "upos_feats_accuracy": 0.6530782627430561,
+      "pair_f1": 0.864923707202876,
+      "macro_f1": 0.4809638083244906
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.5838253901307465,
+      "la_ittb-ud-test": 0.7664365659138127,
+      "la_llct-ud-test": 0.7310934839486689,
+      "la_perseus-ud-test": 0.7304324028461959,
+      "la_proiel-ud-test": 0.5431126250798382,
+      "la_udante-ud-test": 0.5776092774308653
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_sm/resolve/c433837a66f74643ba49bf853b87927954c7d701/la_core_web_sm-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_sm/blob/c433837a66f74643ba49bf853b87927954c7d701/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_sm",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:41:48+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy md",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.6960338976964648,
+      "upos_feats_accuracy": 0.6781244950356392,
+      "pair_f1": 0.889600010745178,
+      "macro_f1": 0.49764911320315547
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.5975326866301138,
+      "la_ittb-ud-test": 0.774780510689632,
+      "la_llct-ud-test": 0.7515677561360522,
+      "la_perseus-ud-test": 0.7613574165298304,
+      "la_proiel-ud-test": 0.5832801078702718,
+      "la_udante-ud-test": 0.6257062146892656
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_md/resolve/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/la_core_web_md-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_md/blob/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_md",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:42:03+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy lg",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.7089699624755372,
+      "upos_feats_accuracy": 0.6922186114153366,
+      "pair_f1": 0.9023713204733573,
+      "macro_f1": 0.5038343143166856
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.6206769295655842,
+      "la_ittb-ud-test": 0.7793378459888748,
+      "la_llct-ud-test": 0.7614934175007267,
+      "la_perseus-ud-test": 0.7750410509031199,
+      "la_proiel-ud-test": 0.6049251295152934,
+      "la_udante-ud-test": 0.6384924174843889
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_lg/resolve/eef57207424f80d2e3806315bdc08554f432f740/la_core_web_lg-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_lg/blob/eef57207424f80d2e3806315bdc08554f432f740/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_lg",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:42:55+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy trf",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.7308113542919726,
+      "upos_feats_accuracy": 0.7147422661902796,
+      "pair_f1": 0.9207893208739053,
+      "macro_f1": 0.5123677606481866
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.6361767186840995,
+      "la_ittb-ud-test": 0.7935124991622545,
+      "la_llct-ud-test": 0.7769425640599693,
+      "la_perseus-ud-test": 0.8216566320014596,
+      "la_proiel-ud-test": 0.6269959548648073,
+      "la_udante-ud-test": 0.6772970561998216
+     },
+     "model_version": "3.9.9",
+     "model_source": "https://huggingface.co/latincy/la_core_web_trf/resolve/8e4accad1fd30bc962703d00ac3e7c0374125af0/la_core_web_trf-3.9.9-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_trf/blob/8e4accad1fd30bc962703d00ac3e7c0374125af0/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_trf",
+      "version": "3.9.9",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:03:12+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "Lamon",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.5872488643912599,
+      "upos_feats_accuracy": 0.5129540190674543,
+      "pair_f1": 0.8023036610680945,
+      "macro_f1": 0.4612395678579061
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.5188738928722059,
+      "la_ittb-ud-test": 0.6554855572682796,
+      "la_llct-ud-test": 0.5353627642343951,
+      "la_perseus-ud-test": 0.7422003284072249,
+      "la_proiel-ud-test": 0.5449577744659712,
+      "la_udante-ud-test": 0.5431906036277133
+     },
+     "model_version": "lamonpy 0.2.0",
+     "model_source": "https://pypi.org/project/lamonpy/0.2.0/",
+     "model_page": "https://pypi.org/project/lamonpy/0.2.0/",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "lamon",
+      "lamonpy": "0.2.0",
+      "requirement": "lamonpy==0.2.0",
+      "environment_python": "3.8"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:03:45+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "odyCy",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy sm",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy md",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy lg",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy trf",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "Lamon",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.6407360093233824,
+      "upos_feats_accuracy": 0.5710571729532262,
+      "pair_f1": 0.8258222407926938,
+      "macro_f1": 0.7316892455591001
+     },
+     "by_subset": {
+      "grc_perseus": 0.5219714681043943,
+      "grc_proiel": 0.8664563617245006,
+      "grc_ptnk": 0.590856369611444
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:04:05+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.6672942020215603,
+      "upos_feats_accuracy": 0.5915193079181514,
+      "pair_f1": 0.8563911827433269,
+      "macro_f1": 0.7528574230948342
+     },
+     "by_subset": {
+      "grc_perseus": 0.5600935159120187,
+      "grc_proiel": 0.8992789544840019,
+      "grc_ptnk": 0.5859269282814614
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:04:26+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.7180125058831439,
+      "upos_feats_accuracy": 0.6455545843698872,
+      "pair_f1": 0.8944066122184263,
+      "macro_f1": 0.7946815024120336
+     },
+     "by_subset": {
+      "grc_perseus": 0.6249821079249964,
+      "grc_proiel": 0.9333032897701667,
+      "grc_ptnk": 0.6294219988401315
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:06:38+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.645957999955176,
+      "upos_feats_accuracy": 0.5407785920796073,
+      "pair_f1": 0.8118404032200673,
+      "macro_f1": 0.47612280848247795
+     },
+     "by_subset": {
+      "grc_perseus": 0.8147812395629562,
+      "grc_proiel": 0.5140453657803815,
+      "grc_ptnk": 0.47370964624009276
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:06:56+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.695174701360407,
+      "upos_feats_accuracy": 0.6049889060714045,
+      "pair_f1": 0.864524043998598,
+      "macro_f1": 0.5187631866790162
+     },
+     "by_subset": {
+      "grc_perseus": 0.8827234123765447,
+      "grc_proiel": 0.5556557007661108,
+      "grc_ptnk": 0.4947805915329596
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:07:17+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.7321544633452117,
+      "upos_feats_accuracy": 0.6497456240614985,
+      "pair_f1": 0.8944984792272468,
+      "macro_f1": 0.5465671605500154
+     },
+     "by_subset": {
+      "grc_perseus": 0.9318192661863639,
+      "grc_proiel": 0.5780381553252216,
+      "grc_ptnk": 0.5260003866228494
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:09:11+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "odyCy",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.8247607521459468,
+      "upos_feats_accuracy": 0.7781438400681324,
+      "pair_f1": 0.9278173326747544,
+      "macro_f1": 0.8451072866961885
+     },
+     "by_subset": {
+      "grc_perseus": 0.8933632329786726,
+      "grc_proiel": 0.9277452305843473,
+      "grc_ptnk": 0.5532572975062826
+     },
+     "model_version": "0.7.0",
+     "model_source": "https://huggingface.co/chcaa/grc_odycy_joint_trf/resolve/83046e93fa6b5dee122c3ca7cff1377512928143/grc_odycy_joint_trf-0.7.0-py3-none-any.whl",
+     "model_page": "https://huggingface.co/chcaa/grc_odycy_joint_trf/blob/83046e93fa6b5dee122c3ca7cff1377512928143/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_odycy_joint_trf",
+      "version": "0.7.0",
+      "spacy_version": ">=3.7.4,<3.8.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u2019"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T10:12:54+00:00"
+    }
+   ]
+  },
+  "ner": {
+   "timestamp": "2026-12-10T11:28:41+0000",
+   "seflag_version": "1.1.0",
+   "cells": [
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "LatinCy sm",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "precision": 0.8285992217898833,
+      "recall": 0.8644205398822813,
+      "f1": 0.8461309228171252,
+      "unlabeled.f1": 0.8697725240886064,
+      "macro_f1": 0.831182518980885
+     },
+     "by_subset": {
+      "CW": 0.9647979139504563,
+      "GWtest": 0.9544706527701591,
+      "Ovid": 0.8131147540983606,
+      "PlinyElder": 0.7995444191343963,
+      "PlinyYounger": 0.8432760364004045
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_sm/resolve/c433837a66f74643ba49bf853b87927954c7d701/la_core_web_sm-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_sm/blob/c433837a66f74643ba49bf853b87927954c7d701/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/Herodotos_dataset/tree/6e5affb55837184fa7b2896926d4ecb1b2c86994",
+     "model_info": {
+      "name": "la_core_web_sm",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/Herodotos_dataset",
+      "repo_type": "dataset",
+      "revision": "6e5affb55837184fa7b2896926d4ecb1b2c86994",
+      "resolved_revision": "6e5affb55837184fa7b2896926d4ecb1b2c86994"
+     },
+     "settings": {
+      "input_normalization": [
+       "nfc",
+       "lunate_sigma"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T11:28:52+00:00"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "LatinCy md",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "precision": 0.8167539267015707,
+      "recall": 0.8548812664907651,
+      "f1": 0.8353827846092821,
+      "unlabeled.f1": 0.8671162237207457,
+      "macro_f1": 0.8200261726314683
+     },
+     "by_subset": {
+      "CW": 0.9544863459037711,
+      "GWtest": 0.9453167298321603,
+      "Ovid": 0.8275862068965517,
+      "PlinyElder": 0.7774637271528171,
+      "PlinyYounger": 0.8580246913580247
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_md/resolve/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/la_core_web_md-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_md/blob/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/Herodotos_dataset/tree/6e5affb55837184fa7b2896926d4ecb1b2c86994",
+     "model_info": {
+      "name": "la_core_web_md",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/Herodotos_dataset",
+      "repo_type": "dataset",
+      "revision": "6e5affb55837184fa7b2896926d4ecb1b2c86994",
+      "resolved_revision": "6e5affb55837184fa7b2896926d4ecb1b2c86994"
+     },
+     "settings": {
+      "input_normalization": [
+       "nfc",
+       "lunate_sigma"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T11:29:06+00:00"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "LatinCy lg",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "precision": 0.8373505780913189,
+      "recall": 0.8672620255733712,
+      "f1": 0.8520438683948156,
+      "unlabeled.f1": 0.8781655034895314,
+      "macro_f1": 0.8376416628845655
+     },
+     "by_subset": {
+      "CW": 0.9491525423728814,
+      "GWtest": 0.9486763911399244,
+      "Ovid": 0.8637532133676092,
+      "PlinyElder": 0.7867867867867868,
+      "PlinyYounger": 0.9400218102508179
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_lg/resolve/eef57207424f80d2e3806315bdc08554f432f740/la_core_web_lg-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_lg/blob/eef57207424f80d2e3806315bdc08554f432f740/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/Herodotos_dataset/tree/6e5affb55837184fa7b2896926d4ecb1b2c86994",
+     "model_info": {
+      "name": "la_core_web_lg",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/Herodotos_dataset",
+      "repo_type": "dataset",
+      "revision": "6e5affb55837184fa7b2896926d4ecb1b2c86994",
+      "resolved_revision": "6e5affb55837184fa7b2896926d4ecb1b2c86994"
+     },
+     "settings": {
+      "input_normalization": [
+       "nfc",
+       "lunate_sigma"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T11:30:02+00:00"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "LatinCy trf",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "precision": 0.7780867630700778,
+      "recall": 0.851836817536026,
+      "f1": 0.8132932855343474,
+      "unlabeled.f1": 0.8452669314988858,
+      "macro_f1": 0.8000332622382431
+     },
+     "by_subset": {
+      "CW": 0.9650711513583441,
+      "GWtest": 0.9606892837910609,
+      "Ovid": 0.7817083692838654,
+      "PlinyElder": 0.7353463587921847,
+      "PlinyYounger": 0.9068736141906873
+     },
+     "model_version": "3.9.9",
+     "model_source": "https://huggingface.co/latincy/la_core_web_trf/resolve/8e4accad1fd30bc962703d00ac3e7c0374125af0/la_core_web_trf-3.9.9-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_trf/blob/8e4accad1fd30bc962703d00ac3e7c0374125af0/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/Herodotos_dataset/tree/6e5affb55837184fa7b2896926d4ecb1b2c86994",
+     "model_info": {
+      "name": "la_core_web_trf",
+      "version": "3.9.9",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/Herodotos_dataset",
+      "repo_type": "dataset",
+      "revision": "6e5affb55837184fa7b2896926d4ecb1b2c86994",
+      "resolved_revision": "6e5affb55837184fa7b2896926d4ecb1b2c86994"
+     },
+     "settings": {
+      "input_normalization": [
+       "nfc",
+       "lunate_sigma"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T11:54:44+00:00"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "UGARIT Flair (flair_grc_bert_ner)",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "UGARIT BERT (grc-ner-bert)",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "UGARIT XLM-R (grc-ner-xlmr)",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "greCy proiel sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "greCy proiel lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "greCy perseus sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "greCy perseus lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "Herodotos (Latin)",
+     "model": "greCy ner trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "LatinCy sm",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "LatinCy md",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "LatinCy lg",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "LatinCy trf",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "UGARIT Flair (flair_grc_bert_ner)",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "precision": 0.8927407407407407,
+      "recall": 0.8738399071925754,
+      "f1": 0.8831892129561776,
+      "unlabeled.f1": 0.9274512677707754,
+      "macro_f1": 0.850884189687059
+     },
+     "by_subset": {},
+     "model_version": "revision 971ad46",
+     "model_source": "https://huggingface.co/UGARIT/flair_grc_bert_ner/tree/971ad46dbb24e7314861f82465cd2184d98c3e3c",
+     "model_page": "https://huggingface.co/UGARIT/flair_grc_bert_ner/blob/971ad46dbb24e7314861f82465cd2184d98c3e3c/README.md",
+     "dataset_page": "https://huggingface.co/UGARIT/flair_grc_multi_ner/tree/7a0442e20b01fd60743b77b7545b76ca847a98e0",
+     "model_info": {
+      "name": "UGARIT/flair_grc_bert_ner",
+      "revision": "971ad46dbb24e7314861f82465cd2184d98c3e3c",
+      "resolved_revision": "971ad46dbb24e7314861f82465cd2184d98c3e3c",
+      "file": "pytorch_model.bin",
+      "tag_type": "ner",
+      "flair_version": "0.15.1"
+     },
+     "dataset_info": {
+      "repo": "UGARIT/flair_grc_multi_ner",
+      "repo_type": "model",
+      "revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0",
+      "resolved_revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u2019"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T12:00:36+00:00"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "UGARIT BERT (grc-ner-bert)",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "precision": 0.9832272990167727,
+      "recall": 0.9860788863109049,
+      "f1": 0.9846510280915146,
+      "unlabeled.f1": 0.9889950767448595,
+      "macro_f1": 0.9818703634413183
+     },
+     "by_subset": {},
+     "model_version": "revision e751fd8",
+     "model_source": "https://huggingface.co/UGARIT/grc-ner-bert/tree/e751fd8991e9f71578aaa6d80a8cebf591f9c5f5",
+     "model_page": "https://huggingface.co/UGARIT/grc-ner-bert/blob/e751fd8991e9f71578aaa6d80a8cebf591f9c5f5/README.md",
+     "dataset_page": "https://huggingface.co/UGARIT/flair_grc_multi_ner/tree/7a0442e20b01fd60743b77b7545b76ca847a98e0",
+     "model_info": {
+      "name": "UGARIT/grc-ner-bert",
+      "revision": "e751fd8991e9f71578aaa6d80a8cebf591f9c5f5",
+      "resolved_revision": "e751fd8991e9f71578aaa6d80a8cebf591f9c5f5",
+      "transformers_version": "4.57.6"
+     },
+     "dataset_info": {
+      "repo": "UGARIT/flair_grc_multi_ner",
+      "repo_type": "model",
+      "revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0",
+      "resolved_revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u2019"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T12:02:45+00:00"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "UGARIT XLM-R (grc-ner-xlmr)",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "precision": 0.9850100893629288,
+      "recall": 0.9910092807424594,
+      "f1": 0.9880005782853838,
+      "unlabeled.f1": 0.9955182882752639,
+      "macro_f1": 0.9850543269779966
+     },
+     "by_subset": {},
+     "model_version": "revision 8a53833",
+     "model_source": "https://huggingface.co/UGARIT/grc-ner-xlmr/tree/8a538339b620c0f5c10942c7a63d7fbdf32a2cd7",
+     "model_page": "https://huggingface.co/UGARIT/grc-ner-xlmr/blob/8a538339b620c0f5c10942c7a63d7fbdf32a2cd7/README.md",
+     "dataset_page": "https://huggingface.co/UGARIT/flair_grc_multi_ner/tree/7a0442e20b01fd60743b77b7545b76ca847a98e0",
+     "model_info": {
+      "name": "UGARIT/grc-ner-xlmr",
+      "revision": "8a538339b620c0f5c10942c7a63d7fbdf32a2cd7",
+      "resolved_revision": "8a538339b620c0f5c10942c7a63d7fbdf32a2cd7",
+      "transformers_version": "4.57.6"
+     },
+     "dataset_info": {
+      "repo": "UGARIT/flair_grc_multi_ner",
+      "repo_type": "model",
+      "revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0",
+      "resolved_revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T12:06:36+00:00"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "greCy proiel sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "precision": 0.6429936305732484,
+      "recall": 0.5855568445475638,
+      "f1": 0.6129326047358834,
+      "unlabeled.f1": 0.8849423193685488,
+      "macro_f1": 0.5161908807070098
+     },
+     "by_subset": {},
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/UGARIT/flair_grc_multi_ner/tree/7a0442e20b01fd60743b77b7545b76ca847a98e0",
+     "model_info": {
+      "name": "grc_proiel_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "UGARIT/flair_grc_multi_ner",
+      "repo_type": "model",
+      "revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0",
+      "resolved_revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0"
+     },
+     "settings": {
+      "input_normalization": [
+       "nfc",
+       "elision_to_u02bc",
+       "final_sigma"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T12:06:51+00:00"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "greCy proiel lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "precision": 0.656327887011908,
+      "recall": 0.6873549883990719,
+      "f1": 0.671483212919677,
+      "unlabeled.f1": 0.9131605043207253,
+      "macro_f1": 0.5667139835224961
+     },
+     "by_subset": {},
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/UGARIT/flair_grc_multi_ner/tree/7a0442e20b01fd60743b77b7545b76ca847a98e0",
+     "model_info": {
+      "name": "grc_proiel_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "UGARIT/flair_grc_multi_ner",
+      "repo_type": "model",
+      "revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0",
+      "resolved_revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0"
+     },
+     "settings": {
+      "input_normalization": [
+       "nfc",
+       "elision_to_u02bc",
+       "final_sigma"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T12:07:07+00:00"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "greCy perseus sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "precision": 0.65349985477781,
+      "recall": 0.6525522041763341,
+      "f1": 0.65302568567697,
+      "unlabeled.f1": 0.9377448846321289,
+      "macro_f1": 0.5439590140446106
+     },
+     "by_subset": {},
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/UGARIT/flair_grc_multi_ner/tree/7a0442e20b01fd60743b77b7545b76ca847a98e0",
+     "model_info": {
+      "name": "grc_perseus_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "UGARIT/flair_grc_multi_ner",
+      "repo_type": "model",
+      "revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0",
+      "resolved_revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0"
+     },
+     "settings": {
+      "input_normalization": [
+       "nfc",
+       "elision_to_u02bc",
+       "final_sigma"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T12:07:22+00:00"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "greCy perseus lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "precision": 0.6487455197132617,
+      "recall": 0.6824245939675174,
+      "f1": 0.6651590106007067,
+      "unlabeled.f1": 0.9125088339222615,
+      "macro_f1": 0.5653710266722247
+     },
+     "by_subset": {},
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/UGARIT/flair_grc_multi_ner/tree/7a0442e20b01fd60743b77b7545b76ca847a98e0",
+     "model_info": {
+      "name": "grc_perseus_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "UGARIT/flair_grc_multi_ner",
+      "repo_type": "model",
+      "revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0",
+      "resolved_revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0"
+     },
+     "settings": {
+      "input_normalization": [
+       "nfc",
+       "elision_to_u02bc",
+       "final_sigma"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T12:07:38+00:00"
+    },
+    {
+     "dataset": "Yousef et al. (Ancient Greek)",
+     "model": "greCy ner trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "precision": 0.7309188865609099,
+      "recall": 0.7082366589327146,
+      "f1": 0.7193990278391516,
+      "unlabeled.f1": 0.8257475327736044,
+      "macro_f1": 0.6417415987370113
+     },
+     "by_subset": {},
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_ner_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/UGARIT/flair_grc_multi_ner/tree/7a0442e20b01fd60743b77b7545b76ca847a98e0",
+     "model_info": {
+      "name": "grc_ner_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "UGARIT/flair_grc_multi_ner",
+      "repo_type": "model",
+      "revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0",
+      "resolved_revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0"
+     },
+     "settings": {
+      "input_normalization": [
+       "nfc",
+       "elision_to_u02bc",
+       "final_sigma"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T12:09:14+00:00"
+    }
+   ]
+  },
+  "pos_tagging": {
+   "timestamp": "2026-12-10T09:11:41+0000",
+   "seflag_version": "1.1.0",
+   "cells": [
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy sm",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.9314864355351276
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.9514445381695487,
+      "la_ittb-ud-test": 0.9755378325849474,
+      "la_llct-ud-test": 0.9577640267452967,
+      "la_perseus-ud-test": 0.9030286444079547,
+      "la_proiel-ud-test": 0.8564331843020367,
+      "la_udante-ud-test": 0.860392506690455
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_sm/resolve/c433837a66f74643ba49bf853b87927954c7d701/la_core_web_sm-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_sm/blob/c433837a66f74643ba49bf853b87927954c7d701/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_sm",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:11:53+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy md",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.9480761979998923
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.9565584141712358,
+      "la_ittb-ud-test": 0.9789893438777562,
+      "la_llct-ud-test": 0.9807716267286848,
+      "la_perseus-ud-test": 0.9306695858419997,
+      "la_proiel-ud-test": 0.8870910510254773,
+      "la_udante-ud-test": 0.8870799881058579
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_md/resolve/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/la_core_web_md-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_md/blob/45c9ac84afecfeb54bc0f6abacbc0aaf9ce1850e/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_md",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:12:07+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy lg",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.9553027990735588
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.9681568958245466,
+      "la_ittb-ud-test": 0.9818041686214061,
+      "la_llct-ud-test": 0.9871672411645002,
+      "la_perseus-ud-test": 0.9381499726327313,
+      "la_proiel-ud-test": 0.8943297140018451,
+      "la_udante-ud-test": 0.8991971454058876
+     },
+     "model_version": "3.9.8",
+     "model_source": "https://huggingface.co/latincy/la_core_web_lg/resolve/eef57207424f80d2e3806315bdc08554f432f740/la_core_web_lg-3.9.8-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_lg/blob/eef57207424f80d2e3806315bdc08554f432f740/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_lg",
+      "version": "3.9.8",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:12:58+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "LatinCy trf",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.9640824460922491
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.9672079291438211,
+      "la_ittb-ud-test": 0.9894779170296897,
+      "la_llct-ud-test": 0.9892022093940779,
+      "la_perseus-ud-test": 0.9572158365261814,
+      "la_proiel-ud-test": 0.9022780498190335,
+      "la_udante-ud-test": 0.9287094855783526
+     },
+     "model_version": "3.9.9",
+     "model_source": "https://huggingface.co/latincy/la_core_web_trf/resolve/8e4accad1fd30bc962703d00ac3e7c0374125af0/la_core_web_trf-3.9.9-py3-none-any.whl",
+     "model_page": "https://huggingface.co/latincy/la_core_web_trf/blob/8e4accad1fd30bc962703d00ac3e7c0374125af0/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "la_core_web_trf",
+      "version": "3.9.9",
+      "spacy_version": ">=3.8.11,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:32:35+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "Lamon",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.7074079393863224
+     },
+     "by_subset": {
+      "la_circse-ud-test": 0.7687157317587516,
+      "la_ittb-ud-test": 0.6876884927283694,
+      "la_llct-ud-test": 0.6358237468333403,
+      "la_perseus-ud-test": 0.80103995621237,
+      "la_proiel-ud-test": 0.7604854162231212,
+      "la_udante-ud-test": 0.6609426107641986
+     },
+     "model_version": "lamonpy 0.2.0",
+     "model_source": "https://pypi.org/project/lamonpy/0.2.0/",
+     "model_page": "https://pypi.org/project/lamonpy/0.2.0/",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/latin_treebanks_ud_test/tree/14ab3708f8f55eaa700ac5828cb3351fe5346474",
+     "model_info": {
+      "name": "lamon",
+      "lamonpy": "0.2.0",
+      "requirement": "lamonpy==0.2.0",
+      "environment_python": "3.8"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/latin_treebanks_ud_test",
+      "revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "resolved_revision": "14ab3708f8f55eaa700ac5828cb3351fe5346474",
+      "split": "test",
+      "format": "conllu"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:33:07+00:00"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy proiel trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus sm",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus lg",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "greCy perseus trf",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Latin",
+     "model": "odyCy",
+     "status": "not_applicable",
+     "reason": "model language grc, dataset language la"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy sm",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy md",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy lg",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "LatinCy trf",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "Lamon",
+     "status": "not_applicable",
+     "reason": "model language la, dataset language grc"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.8540083820793832
+     },
+     "by_subset": {
+      "grc_perseus": 0.7790925139558185,
+      "grc_proiel": 0.9329277452305843,
+      "grc_ptnk": 0.9042141890585733
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:33:27+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.8830318922432148
+     },
+     "by_subset": {
+      "grc_perseus": 0.8210315377642063,
+      "grc_proiel": 0.950428120775124,
+      "grc_ptnk": 0.9219021844190992
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:33:46+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy proiel trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.9007373540420001
+     },
+     "by_subset": {
+      "grc_perseus": 0.8486091893697219,
+      "grc_proiel": 0.9608682589755145,
+      "grc_ptnk": 0.928958051420839
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_proiel_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:35:38+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus sm",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.8093189000201708
+     },
+     "by_subset": {
+      "grc_perseus": 0.7898277589579655,
+      "grc_proiel": 0.8191377497371188,
+      "grc_ptnk": 0.8361685675623429
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_sm-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_sm",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:35:56+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus lg",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.868195163495372
+     },
+     "by_subset": {
+      "grc_perseus": 0.845985018369197,
+      "grc_proiel": 0.8815532522157128,
+      "grc_ptnk": 0.8959984535086024
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_lg-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_lg",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:36:16+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "greCy perseus trf",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.8957170712028508
+     },
+     "by_subset": {
+      "grc_perseus": 0.8861109785772222,
+      "grc_proiel": 0.8984527564969206,
+      "grc_ptnk": 0.9116566789097236
+     },
+     "model_version": "3.7.5",
+     "model_source": "https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_trf-3.7.5-py3-none-any.whl",
+     "model_page": "https://github.com/jmyerston/greCy/tree/37e9da7ab148ff6e2ff3f8e33d7ee65472010ba8",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_perseus_trf",
+      "version": "3.7.5",
+      "spacy_version": ">=3.8.2,<3.9.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u02bc"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:38:07+00:00"
+    },
+    {
+     "dataset": "UD Ancient Greek",
+     "model": "odyCy",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "accuracy": 0.9336605481969564
+     },
+     "by_subset": {
+      "grc_perseus": 0.9333460565866692,
+      "grc_proiel": 0.9552350908817786,
+      "grc_ptnk": 0.9065339261550358
+     },
+     "model_version": "0.7.0",
+     "model_source": "https://huggingface.co/chcaa/grc_odycy_joint_trf/resolve/83046e93fa6b5dee122c3ca7cff1377512928143/grc_odycy_joint_trf-0.7.0-py3-none-any.whl",
+     "model_page": "https://huggingface.co/chcaa/grc_odycy_joint_trf/blob/83046e93fa6b5dee122c3ca7cff1377512928143/README.md",
+     "dataset_page": "https://huggingface.co/datasets/daidalos-project/ancient_greek_treebanks_ud_test/tree/b40a2b73e83317051e42b3cb19f90399a04f783f",
+     "model_info": {
+      "name": "grc_odycy_joint_trf",
+      "version": "0.7.0",
+      "spacy_version": ">=3.7.4,<3.8.0"
+     },
+     "dataset_info": {
+      "repo": "daidalos-project/ancient_greek_treebanks_ud_test",
+      "revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "resolved_revision": "b40a2b73e83317051e42b3cb19f90399a04f783f",
+      "split": "test",
+      "format": "table",
+      "fingerprint": "f4d4563f19870aab"
+     },
+     "settings": {
+      "input_normalization": [
+       "elision_to_u2019"
+      ]
+     },
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-10T09:41:27+00:00"
+    }
+   ]
+  },
+  "synonym_selection": {
+   "timestamp": "2026-12-09T14:29:11+0000",
+   "seflag_version": "1.1.0",
+   "cells": [
+    {
+     "dataset": "LASLA synonyms (Latin)",
+     "model": "fastText CBOW 100 (LASLA lemmas)",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.8057142857142857,
+      "chance_accuracy": 0.25,
+      "coverage": 0.6342877854295035
+     },
+     "by_subset": {},
+     "model_version": "sha256 1ebf26e1565d…",
+     "model_source": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-100-CBOW-win10-min5.vec",
+     "model_page": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-100-CBOW-win10-min5.vec",
+     "dataset_page": "https://zenodo.org/records/4022818",
+     "model_info": {
+      "file": "allLASLA-lemmi-fast-100-CBOW-win10-min5.vec",
+      "format": "word2vec_text",
+      "dimensions": 100,
+      "vocabulary_size": 11327,
+      "case_insensitive": false,
+      "subwords": false,
+      "source": {
+       "url": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-100-CBOW-win10-min5.vec",
+       "checksum": "sha256:1ebf26e1565d5f274e3c11330f1bbd5103750de2008576d0b387c7305efcfaa5"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "sha256:1ebf26e1565d5f274e3c11330f1bbd5103750de2008576d0b387c7305efcfaa5"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content",
+      "checksum": "md5:6c0d8edd89abbf9db10654579e59f567"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:29:13+00:00"
+    },
+    {
+     "dataset": "LASLA synonyms (Latin)",
+     "model": "fastText skip-gram 100 (LASLA lemmas)",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.8691428571428571,
+      "chance_accuracy": 0.25,
+      "coverage": 0.6342877854295035
+     },
+     "by_subset": {},
+     "model_version": "sha256 4252e2d9ce4e…",
+     "model_source": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-100-SKIP-win5-min5.vec",
+     "model_page": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-100-SKIP-win5-min5.vec",
+     "dataset_page": "https://zenodo.org/records/4022818",
+     "model_info": {
+      "file": "allLASLA-lemmi-fast-100-SKIP-win5-min5.vec",
+      "format": "word2vec_text",
+      "dimensions": 100,
+      "vocabulary_size": 11327,
+      "case_insensitive": false,
+      "subwords": false,
+      "source": {
+       "url": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-100-SKIP-win5-min5.vec",
+       "checksum": "sha256:4252e2d9ce4ea9e89a469f27db88f4a90a02fade998e7a038c4cd05590147f9c"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "sha256:4252e2d9ce4ea9e89a469f27db88f4a90a02fade998e7a038c4cd05590147f9c"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content",
+      "checksum": "md5:6c0d8edd89abbf9db10654579e59f567"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:29:15+00:00"
+    },
+    {
+     "dataset": "LASLA synonyms (Latin)",
+     "model": "fastText CBOW 300 (LASLA lemmas)",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.7942857142857143,
+      "chance_accuracy": 0.25,
+      "coverage": 0.6342877854295035
+     },
+     "by_subset": {},
+     "model_version": "sha256 56354ce18d28…",
+     "model_source": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-300-CBOW-win10-min5.vec",
+     "model_page": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-300-CBOW-win10-min5.vec",
+     "dataset_page": "https://zenodo.org/records/4022818",
+     "model_info": {
+      "file": "allLASLA-lemmi-fast-300-CBOW-win10-min5.vec",
+      "format": "word2vec_text",
+      "dimensions": 300,
+      "vocabulary_size": 11327,
+      "case_insensitive": false,
+      "subwords": false,
+      "source": {
+       "url": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-300-CBOW-win10-min5.vec",
+       "checksum": "sha256:56354ce18d2874799f18185f025549787c677ded75668c36fe390951c7f05912"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "sha256:56354ce18d2874799f18185f025549787c677ded75668c36fe390951c7f05912"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content",
+      "checksum": "md5:6c0d8edd89abbf9db10654579e59f567"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:29:19+00:00"
+    },
+    {
+     "dataset": "LASLA synonyms (Latin)",
+     "model": "fastText skip-gram 300 (LASLA lemmas)",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.864,
+      "chance_accuracy": 0.25,
+      "coverage": 0.6342877854295035
+     },
+     "by_subset": {},
+     "model_version": "sha256 ebe036f0442b…",
+     "model_source": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-300-SKIP-win5-min5.vec",
+     "model_page": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-300-SKIP-win5-min5.vec",
+     "dataset_page": "https://zenodo.org/records/4022818",
+     "model_info": {
+      "file": "allLASLA-lemmi-fast-300-SKIP-win5-min5.vec",
+      "format": "word2vec_text",
+      "dimensions": 300,
+      "vocabulary_size": 11327,
+      "case_insensitive": false,
+      "subwords": false,
+      "source": {
+       "url": "https://embeddings.lila-erc.eu/samples/download/fasttext/allLASLA-lemmi-fast-300-SKIP-win5-min5.vec",
+       "checksum": "sha256:ebe036f0442bfaded636313dd4d2173d2293daa29e8ccbd77a65429042f0050b"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "sha256:ebe036f0442bfaded636313dd4d2173d2293daa29e8ccbd77a65429042f0050b"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content",
+      "checksum": "md5:6c0d8edd89abbf9db10654579e59f567"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:29:23+00:00"
+    },
+    {
+     "dataset": "LASLA synonyms (Latin)",
+     "model": "word2vec CBOW 100 (LASLA lemmas)",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.8114285714285714,
+      "chance_accuracy": 0.25,
+      "coverage": 0.6342877854295035
+     },
+     "by_subset": {},
+     "model_version": "sha256 0d2c62b22fc0…",
+     "model_source": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-100-nocase-w5-CBOW.bin",
+     "model_page": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-100-nocase-w5-CBOW.bin",
+     "dataset_page": "https://zenodo.org/records/4022818",
+     "model_info": {
+      "file": "allLASLAlemmi-vector-100-nocase-w5-CBOW.bin",
+      "format": "word2vec",
+      "dimensions": 100,
+      "vocabulary_size": 11327,
+      "case_insensitive": false,
+      "subwords": false,
+      "source": {
+       "url": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-100-nocase-w5-CBOW.bin",
+       "checksum": "sha256:0d2c62b22fc0412ab9527cd3234183feef984169da11cb7310cbe73ac63aa8b0"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "sha256:0d2c62b22fc0412ab9527cd3234183feef984169da11cb7310cbe73ac63aa8b0"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content",
+      "checksum": "md5:6c0d8edd89abbf9db10654579e59f567"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:29:23+00:00"
+    },
+    {
+     "dataset": "LASLA synonyms (Latin)",
+     "model": "word2vec skip-gram 100 (LASLA lemmas)",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.7982857142857143,
+      "chance_accuracy": 0.25,
+      "coverage": 0.6342877854295035
+     },
+     "by_subset": {},
+     "model_version": "sha256 44f9d63723d1…",
+     "model_source": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-100-nocase-w10-SKIP.bin",
+     "model_page": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-100-nocase-w10-SKIP.bin",
+     "dataset_page": "https://zenodo.org/records/4022818",
+     "model_info": {
+      "file": "allLASLAlemmi-vector-100-nocase-w10-SKIP.bin",
+      "format": "word2vec",
+      "dimensions": 100,
+      "vocabulary_size": 11327,
+      "case_insensitive": false,
+      "subwords": false,
+      "source": {
+       "url": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-100-nocase-w10-SKIP.bin",
+       "checksum": "sha256:44f9d63723d1eec2650f1b8dfb82db81abf42013aea28cda1169d20480784ee1"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "sha256:44f9d63723d1eec2650f1b8dfb82db81abf42013aea28cda1169d20480784ee1"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content",
+      "checksum": "md5:6c0d8edd89abbf9db10654579e59f567"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:29:24+00:00"
+    },
+    {
+     "dataset": "LASLA synonyms (Latin)",
+     "model": "word2vec CBOW 300 (LASLA lemmas)",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.8085714285714286,
+      "chance_accuracy": 0.25,
+      "coverage": 0.6342877854295035
+     },
+     "by_subset": {},
+     "model_version": "sha256 4fa5f6cc2706…",
+     "model_source": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-300-nocase-w5-CBOW.bin",
+     "model_page": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-300-nocase-w5-CBOW.bin",
+     "dataset_page": "https://zenodo.org/records/4022818",
+     "model_info": {
+      "file": "allLASLAlemmi-vector-300-nocase-w5-CBOW.bin",
+      "format": "word2vec",
+      "dimensions": 300,
+      "vocabulary_size": 11327,
+      "case_insensitive": false,
+      "subwords": false,
+      "source": {
+       "url": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-300-nocase-w5-CBOW.bin",
+       "checksum": "sha256:4fa5f6cc27066eb6f42eac64ae6917e2c66b9c44a2f9dcd798c6fdd4328b2b36"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "sha256:4fa5f6cc27066eb6f42eac64ae6917e2c66b9c44a2f9dcd798c6fdd4328b2b36"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content",
+      "checksum": "md5:6c0d8edd89abbf9db10654579e59f567"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:29:24+00:00"
+    },
+    {
+     "dataset": "LASLA synonyms (Latin)",
+     "model": "word2vec skip-gram 300 (LASLA lemmas)",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.7948571428571428,
+      "chance_accuracy": 0.25,
+      "coverage": 0.6342877854295035
+     },
+     "by_subset": {},
+     "model_version": "sha256 1a7b1874610a…",
+     "model_source": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-300-nocase-w10-SKIP.bin",
+     "model_page": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-300-nocase-w10-SKIP.bin",
+     "dataset_page": "https://zenodo.org/records/4022818",
+     "model_info": {
+      "file": "allLASLAlemmi-vector-300-nocase-w10-SKIP.bin",
+      "format": "word2vec",
+      "dimensions": 300,
+      "vocabulary_size": 11327,
+      "case_insensitive": false,
+      "subwords": false,
+      "source": {
+       "url": "https://embeddings.lila-erc.eu/samples/download/word2vec/allLASLAlemmi-vector-300-nocase-w10-SKIP.bin",
+       "checksum": "sha256:1a7b1874610affe20f447ed4712776a2b8b600950096512af7a79fb65f6729a2"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "sha256:1a7b1874610affe20f447ed4712776a2b8b600950096512af7a79fb65f6729a2"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content",
+      "checksum": "md5:6c0d8edd89abbf9db10654579e59f567"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:29:25+00:00"
+    },
+    {
+     "dataset": "LASLA synonyms (Latin)",
+     "model": "fastText skip-gram 100 (Opera Maiora lemmas)",
+     "status": "ok",
+     "language": "la",
+     "metrics": {
+      "accuracy": 0.8709677419354839,
+      "chance_accuracy": 0.25,
+      "coverage": 0.011235955056179775
+     },
+     "by_subset": {},
+     "model_version": "sha256 05f4a8ce4561…",
+     "model_source": "https://embeddings.lila-erc.eu/samples/download/OperaMaiora/opera-maiora-lemmas_skip_100.vec",
+     "model_page": "https://embeddings.lila-erc.eu/samples/download/OperaMaiora/opera-maiora-lemmas_skip_100.vec",
+     "dataset_page": "https://zenodo.org/records/4022818",
+     "model_info": {
+      "file": "opera-maiora-lemmas_skip_100.vec",
+      "format": "word2vec_text",
+      "dimensions": 100,
+      "vocabulary_size": 6724,
+      "case_insensitive": false,
+      "subwords": false,
+      "source": {
+       "url": "https://embeddings.lila-erc.eu/samples/download/OperaMaiora/opera-maiora-lemmas_skip_100.vec",
+       "checksum": "sha256:05f4a8ce4561370c0737c908a270e6242dbbe4b5c08aaa5523d157c99c7f8767"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "sha256:05f4a8ce4561370c0737c908a270e6242dbbe4b5c08aaa5523d157c99c7f8767"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/4022818/files/syn-selection-benchmark-Latin.tsv/content",
+      "checksum": "md5:6c0d8edd89abbf9db10654579e59f567"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:29:26+00:00"
+    }
+   ]
+  },
+  "word_retrieval": {
+   "timestamp": "2026-12-09T15:04:09+0000",
+   "seflag_version": "1.1.0",
+   "cells": [
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText CBOW 50",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "hits_at_1": 0.006818181818181818,
+      "hits_at_10": 0.03636363636363636,
+      "mrr_at_10": 0.015248917748917748,
+      "coverage": 0.8163265306122449
+     },
+     "by_subset": {},
+     "model_version": "md5 7b00b76b1464…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim50.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_cbow_nn2_xn10_dim50.vec",
+      "format": "word2vec_text",
+      "dimensions": 50,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim50.vec/content",
+       "checksum": "md5:7b00b76b14647e9c9dd97b815d115611"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:7b00b76b14647e9c9dd97b815d115611"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/3_agree_final_benchmark.json/content",
+      "checksum": "md5:da5ae1f2a67836cccb7b25058df97e13"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T15:04:21+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText CBOW 100",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "hits_at_1": 0.004545454545454545,
+      "hits_at_10": 0.03636363636363636,
+      "mrr_at_10": 0.012692099567099567,
+      "coverage": 0.8163265306122449
+     },
+     "by_subset": {},
+     "model_version": "md5 abe5a99b83bd…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim100.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_cbow_nn2_xn10_dim100.vec",
+      "format": "word2vec_text",
+      "dimensions": 100,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim100.vec/content",
+       "checksum": "md5:abe5a99b83bdcb5123c2520398a6ed92"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:abe5a99b83bdcb5123c2520398a6ed92"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/3_agree_final_benchmark.json/content",
+      "checksum": "md5:da5ae1f2a67836cccb7b25058df97e13"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T15:04:43+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText CBOW 150",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "hits_at_1": 0.006818181818181818,
+      "hits_at_10": 0.029545454545454545,
+      "mrr_at_10": 0.01183982683982684,
+      "coverage": 0.8163265306122449
+     },
+     "by_subset": {},
+     "model_version": "md5 c05bc78cf255…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim150.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_cbow_nn2_xn10_dim150.vec",
+      "format": "word2vec_text",
+      "dimensions": 150,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim150.vec/content",
+       "checksum": "md5:c05bc78cf255b34c771663ab75db1255"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:c05bc78cf255b34c771663ab75db1255"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/3_agree_final_benchmark.json/content",
+      "checksum": "md5:da5ae1f2a67836cccb7b25058df97e13"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T15:05:16+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText skip-gram 50",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "hits_at_1": 0.006818181818181818,
+      "hits_at_10": 0.04772727272727273,
+      "mrr_at_10": 0.01803300865800866,
+      "coverage": 0.8163265306122449
+     },
+     "by_subset": {},
+     "model_version": "md5 3653ec493e03…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim50.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_skipgram_nn2_xn10_dim50.vec",
+      "format": "word2vec_text",
+      "dimensions": 50,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim50.vec/content",
+       "checksum": "md5:3653ec493e03f56b228c64c520532cb8"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:3653ec493e03f56b228c64c520532cb8"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/3_agree_final_benchmark.json/content",
+      "checksum": "md5:da5ae1f2a67836cccb7b25058df97e13"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T15:05:28+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText skip-gram 100",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "hits_at_1": 0.011363636363636364,
+      "hits_at_10": 0.05454545454545454,
+      "mrr_at_10": 0.02268578643578643,
+      "coverage": 0.8163265306122449
+     },
+     "by_subset": {},
+     "model_version": "md5 1aa80199cec5…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim100.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_skipgram_nn2_xn10_dim100.vec",
+      "format": "word2vec_text",
+      "dimensions": 100,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim100.vec/content",
+       "checksum": "md5:1aa80199cec5b36437085dbbc73536d6"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:1aa80199cec5b36437085dbbc73536d6"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/3_agree_final_benchmark.json/content",
+      "checksum": "md5:da5ae1f2a67836cccb7b25058df97e13"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T15:05:51+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText skip-gram 150",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "hits_at_1": 0.004545454545454545,
+      "hits_at_10": 0.056818181818181816,
+      "mrr_at_10": 0.020091089466089465,
+      "coverage": 0.8163265306122449
+     },
+     "by_subset": {},
+     "model_version": "md5 f49be78c9e5b…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim150.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_skipgram_nn2_xn10_dim150.vec",
+      "format": "word2vec_text",
+      "dimensions": 150,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim150.vec/content",
+       "checksum": "md5:f49be78c9e5babeabe39d3de324affa6"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:f49be78c9e5babeabe39d3de324affa6"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/3_agree_final_benchmark.json/content",
+      "checksum": "md5:da5ae1f2a67836cccb7b25058df97e13"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T15:06:27+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText skip-gram 300",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "hits_at_1": 0.0022727272727272726,
+      "hits_at_10": 0.04318181818181818,
+      "mrr_at_10": 0.012606421356421357,
+      "coverage": 0.8163265306122449
+     },
+     "by_subset": {},
+     "model_version": "md5 142ac279b44f…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim300.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_skipgram_nn2_xn10_dim300.vec",
+      "format": "word2vec_text",
+      "dimensions": 300,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim300.vec/content",
+       "checksum": "md5:142ac279b44f1a881831838898660d4f"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:142ac279b44f1a881831838898660d4f"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/3_agree_final_benchmark.json/content",
+      "checksum": "md5:da5ae1f2a67836cccb7b25058df97e13"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T15:07:46+00:00"
+    }
+   ]
+  },
+  "word_similarity": {
+   "timestamp": "2026-12-09T14:29:30+0000",
+   "seflag_version": "1.1.0",
+   "cells": [
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText CBOW 50",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "spearman": 0.37704725771189096,
+      "pearson": 0.3783246200452406,
+      "coverage": 0.7663421418636995
+     },
+     "by_subset": {},
+     "model_version": "md5 7b00b76b1464…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim50.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_cbow_nn2_xn10_dim50.vec",
+      "format": "word2vec_text",
+      "dimensions": 50,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim50.vec/content",
+       "checksum": "md5:7b00b76b14647e9c9dd97b815d115611"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:7b00b76b14647e9c9dd97b815d115611"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/2_agree_task2.json/content",
+      "checksum": "md5:3f037ae1ad530f9098eda1e64e19243a"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:31:30+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText CBOW 100",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "spearman": 0.380251211379348,
+      "pearson": 0.3838534312561709,
+      "coverage": 0.7663421418636995
+     },
+     "by_subset": {},
+     "model_version": "md5 abe5a99b83bd…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim100.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_cbow_nn2_xn10_dim100.vec",
+      "format": "word2vec_text",
+      "dimensions": 100,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim100.vec/content",
+       "checksum": "md5:abe5a99b83bdcb5123c2520398a6ed92"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:abe5a99b83bdcb5123c2520398a6ed92"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/2_agree_task2.json/content",
+      "checksum": "md5:3f037ae1ad530f9098eda1e64e19243a"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:34:10+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText CBOW 150",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "spearman": 0.3865211366037573,
+      "pearson": 0.39102139782693063,
+      "coverage": 0.7663421418636995
+     },
+     "by_subset": {},
+     "model_version": "md5 c05bc78cf255…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim150.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_cbow_nn2_xn10_dim150.vec",
+      "format": "word2vec_text",
+      "dimensions": 150,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim150.vec/content",
+       "checksum": "md5:c05bc78cf255b34c771663ab75db1255"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:c05bc78cf255b34c771663ab75db1255"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/2_agree_task2.json/content",
+      "checksum": "md5:3f037ae1ad530f9098eda1e64e19243a"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:38:02+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText skip-gram 50",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "spearman": 0.40584020214296623,
+      "pearson": 0.40787432276613267,
+      "coverage": 0.7663421418636995
+     },
+     "by_subset": {},
+     "model_version": "md5 3653ec493e03…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim50.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_skipgram_nn2_xn10_dim50.vec",
+      "format": "word2vec_text",
+      "dimensions": 50,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim50.vec/content",
+       "checksum": "md5:3653ec493e03f56b228c64c520532cb8"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:3653ec493e03f56b228c64c520532cb8"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/2_agree_task2.json/content",
+      "checksum": "md5:3f037ae1ad530f9098eda1e64e19243a"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:39:24+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText skip-gram 100",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "spearman": 0.42791250401256503,
+      "pearson": 0.42983764599326313,
+      "coverage": 0.7663421418636995
+     },
+     "by_subset": {},
+     "model_version": "md5 1aa80199cec5…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim100.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_skipgram_nn2_xn10_dim100.vec",
+      "format": "word2vec_text",
+      "dimensions": 100,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim100.vec/content",
+       "checksum": "md5:1aa80199cec5b36437085dbbc73536d6"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:1aa80199cec5b36437085dbbc73536d6"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/2_agree_task2.json/content",
+      "checksum": "md5:3f037ae1ad530f9098eda1e64e19243a"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:41:54+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText skip-gram 150",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "spearman": 0.4247240760801598,
+      "pearson": 0.4263141324120034,
+      "coverage": 0.7663421418636995
+     },
+     "by_subset": {},
+     "model_version": "md5 f49be78c9e5b…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim150.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_skipgram_nn2_xn10_dim150.vec",
+      "format": "word2vec_text",
+      "dimensions": 150,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim150.vec/content",
+       "checksum": "md5:f49be78c9e5babeabe39d3de324affa6"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:f49be78c9e5babeabe39d3de324affa6"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/2_agree_task2.json/content",
+      "checksum": "md5:3f037ae1ad530f9098eda1e64e19243a"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:45:50+00:00"
+    },
+    {
+     "dataset": "AGREE (Ancient Greek)",
+     "model": "fastText skip-gram 300",
+     "status": "ok",
+     "language": "grc",
+     "metrics": {
+      "spearman": 0.41144470539839667,
+      "pearson": 0.4127051410962671,
+      "coverage": 0.7663421418636995
+     },
+     "by_subset": {},
+     "model_version": "md5 142ac279b44f…",
+     "model_source": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim300.vec/content",
+     "model_page": "https://zenodo.org/records/7630945",
+     "dataset_page": "https://zenodo.org/records/8027490",
+     "model_info": {
+      "file": "grc_fasttext_skipgram_nn2_xn10_dim300.vec",
+      "format": "word2vec_text",
+      "dimensions": 300,
+      "vocabulary_size": 381105,
+      "case_insensitive": true,
+      "subwords": false,
+      "source": {
+       "url": "https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim300.vec/content",
+       "checksum": "md5:142ac279b44f1a881831838898660d4f"
+      },
+      "gensim_version": "4.4.0",
+      "checksum": "md5:142ac279b44f1a881831838898660d4f"
+     },
+     "dataset_info": {
+      "url": "https://zenodo.org/api/records/8027490/files/2_agree_task2.json/content",
+      "checksum": "md5:3f037ae1ad530f9098eda1e64e19243a"
+     },
+     "settings": {},
+     "seflag_version": "1.1.0",
+     "timestamp": "2026-12-09T14:52:11+00:00"
+    }
+   ]
+  }
+ }
+}

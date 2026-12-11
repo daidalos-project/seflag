@@ -1,0 +1,124 @@
+# SEFLAG benchmark: lemmatization on the Universal Dependencies treebanks
+# One of the evaluation matrices whose results are listed in the repository README and in the documentation
+# (docs/results). Each model is evaluated under the conditions that suit it best (see the comments), so that the
+# scores show what the model can do. Run with: seflag run lemmatization.yaml
+name: benchmark-lemmatization
+task: lemmatization
+matrix:
+  datasets:
+    - label: UD Latin
+      language: la
+      dataset:
+        source: huggingface
+        repo: daidalos-project/latin_treebanks_ud_test
+        revision: 14ab3708f8f55eaa700ac5828cb3351fe5346474   # UD 2.15 test sets of all Latin treebanks
+        split: test
+      options:   # the same for all models: the treebanks differ in u/v, j/i and case of lemmas (ENCODING.md), and
+                 # Morpheus marks homonyms with numbers ('sum1')
+        label_normalization: [strip_homonym_digits, v_to_u, j_to_i, lowercase]
+    - label: UD Ancient Greek
+      language: grc
+      dataset:
+        source: huggingface
+        repo: daidalos-project/ancient_greek_treebanks_ud_test
+        revision: b40a2b73e83317051e42b3cb19f90399a04f783f   # UD 2.15 test sets of all Ancient Greek treebanks
+        split: test
+      options:   # the same for all models: Morpheus marks homonyms with numbers, and odyCy lowercases proper names
+        label_normalization: [strip_homonym_digits, lowercase]
+  models:
+    - label: LatinCy sm
+      language: la
+      model:
+        backend: spacy
+        name: la_core_web_sm
+        exclude: [enclitic_splitter]   # LatinCy >= 3.9 splits enclitics (-que, -ne, ...), which changes the gold tokens
+    - label: LatinCy md
+      language: la
+      model:
+        backend: spacy
+        name: la_core_web_md
+        exclude: [enclitic_splitter]   # LatinCy >= 3.9 splits enclitics (-que, -ne, ...), which changes the gold tokens
+    - label: LatinCy lg
+      language: la
+      model:
+        backend: spacy
+        name: la_core_web_lg
+        exclude: [enclitic_splitter]   # LatinCy >= 3.9 splits enclitics (-que, -ne, ...), which changes the gold tokens
+    - label: LatinCy trf
+      language: la
+      model:
+        backend: spacy
+        name: la_core_web_trf
+        exclude: [enclitic_splitter]   # LatinCy >= 3.9 splits enclitics (-que, -ne, ...), which changes the gold tokens
+        launcher:   # spacy-transformers 1.3.9, which conflicts with greCy's transformer models
+          requirements: ["https://huggingface.co/latincy/la_core_web_trf/resolve/8e4accad1fd30bc962703d00ac3e7c0374125af0/la_core_web_trf-3.9.9-py3-none-any.whl"]
+    - label: Lamon
+      language: la
+      model:
+        backend: lamon   # runs in a separate Python 3.8 environment that uv creates on first use
+        workers: 4
+    - label: Morpheus
+      model:
+        backend: morpheus
+        unknown: empty   # unanalysable words count as errors
+    - label: greCy proiel sm
+      language: grc
+      model:
+        backend: spacy
+        name: grc_proiel_sm
+      options:   # greCy expects elision marks as U+02BC (ENCODING.md)
+        input_normalization: [elision_to_u02bc]
+    - label: greCy proiel lg
+      language: grc
+      model:
+        backend: spacy
+        name: grc_proiel_lg
+      options:   # greCy expects elision marks as U+02BC (ENCODING.md)
+        input_normalization: [elision_to_u02bc]
+    - label: greCy proiel trf
+      language: grc
+      model:
+        backend: spacy
+        name: grc_proiel_trf
+        launcher:   # spacy-transformers 1.1, which needs an older Python
+          python: "3.10"
+          requirements: ["https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_proiel_trf-3.7.5-py3-none-any.whl"]
+      options:   # greCy expects elision marks as U+02BC (ENCODING.md)
+        input_normalization: [elision_to_u02bc]
+    - label: greCy perseus sm
+      language: grc
+      model:
+        backend: spacy
+        name: grc_perseus_sm
+      options:   # greCy expects elision marks as U+02BC (ENCODING.md)
+        input_normalization: [elision_to_u02bc]
+    - label: greCy perseus lg
+      language: grc
+      model:
+        backend: spacy
+        name: grc_perseus_lg
+      options:   # greCy expects elision marks as U+02BC (ENCODING.md)
+        input_normalization: [elision_to_u02bc]
+    - label: greCy perseus trf
+      language: grc
+      model:
+        backend: spacy
+        name: grc_perseus_trf
+        launcher:   # spacy-transformers 1.1, which needs an older Python
+          python: "3.10"
+          requirements: ["https://github.com/jmyerston/greCy/releases/download/v3.7.5/grc_perseus_trf-3.7.5-py3-none-any.whl"]
+      options:   # greCy expects elision marks as U+02BC (ENCODING.md)
+        input_normalization: [elision_to_u02bc]
+    - label: odyCy
+      language: grc
+      model:
+        backend: spacy
+        name: grc_odycy_joint_trf
+        launcher:   # spaCy 3.7; its thinc build needs numpy 1
+          python: "3.10"
+          requirements: ["https://huggingface.co/chcaa/grc_odycy_joint_trf/resolve/83046e93fa6b5dee122c3ca7cff1377512928143/grc_odycy_joint_trf-0.7.0-py3-none-any.whl", click, "numpy<2"]
+      options:   # odyCy recognizes elision only with U+2019 or an apostrophe
+        input_normalization: [elision_to_u2019]
+  table:
+    percent: true
+    digits: 2

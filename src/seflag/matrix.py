@@ -49,7 +49,7 @@ from typing import Any
 import yaml
 from pydantic import BaseModel, ConfigDict, Field, ValidationError, model_validator
 
-from seflag import __version__, registry
+from seflag import __version__, provenance, registry
 from seflag.components import section_label
 from seflag.config import DatasetSpec, EvaluationConfig, ModelSpec, OutputOptions, TaskSpec, load_config
 from seflag.enums import ComponentKind, Language, TaskType
@@ -332,7 +332,8 @@ class MatrixResult:
             lines.append(f"\nFailed: {cell.dataset} × {cell.model}: {cell.reason}")
         return "\n".join(lines)
 
-    def to_dict(self) -> dict[str, Any]:
+    def to_dict(self, local_paths: set[str] | None = None) -> dict[str, Any]:
+        """The matrix as written to matrix.json: without local paths, which are added to ``local_paths``."""
         cells: list[dict[str, Any]] = []
         for c in self.cells:
             entry: dict[str, Any] = {"dataset": c.dataset, "model": c.model, "status": c.status}
@@ -346,14 +347,16 @@ class MatrixResult:
                 if c.result.path is not None:
                     entry["result_file"] = c.result.path.name
             cells.append(entry)
-        return {"name": self.name, "timestamp": self.timestamp, "seflag_version": __version__,
-                "metrics": self.metrics, "cells": cells, "config": self.source}
+        return provenance.public({"name": self.name, "timestamp": self.timestamp, "seflag_version": __version__,
+                                  "metrics": self.metrics, "cells": cells, "config": self.source}, local_paths)
 
     def save(self, directory: Path) -> Path:
         directory.mkdir(parents=True, exist_ok=True)
-        (directory / "matrix.json").write_text(json.dumps(self.to_dict(), ensure_ascii=False, indent=2, default=str),
-                                               encoding="utf-8")
-        (directory / "table.md").write_text(self.table() + "\n", encoding="utf-8")
+        local_paths: set[str] = set()
+        (directory / "matrix.json").write_text(json.dumps(self.to_dict(local_paths), ensure_ascii=False, indent=2,
+                                                          default=str), encoding="utf-8")
+        (directory / "table.md").write_text(provenance.public(self.table(), local_paths) + "\n", encoding="utf-8")
+        provenance.log_local_paths(local_paths, directory)
         self.path = directory
         return directory
 

@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 import pytest
 import yaml
@@ -130,3 +131,49 @@ def test_cli_runs_matrix_files(conllu_dir, fake_backend, capsys):
     assert not (conllu_dir.parent / "out").exists()
     with pytest.raises(MissingDependencyError, match="model not installed"):
         run_matrix(load_matrix(path, output={"dir": None}), fail_fast=True)
+
+
+class PathInErrorBackend(LowercaseBackend):
+    """A model that fails with a message naming a local file, as real backends do."""
+
+    def predict(self, sentences):
+        raise MissingDependencyError(f"no model at {Path.home() / 'models' / 'lemmas.bin'}")
+
+
+def test_result_files_contain_no_local_paths(conllu_dir, fake_backend, monkeypatch, caplog):
+    """Result files may be shared: local paths (data, output directory, paths in error messages) are written as
+    <local>/<name> and shown in full only on the command line."""
+    monkeypatch.setitem(registry.BUILTINS["backends"], "pathy", "seflag.tests.test_matrix:PathInErrorBackend")
+    data = matrix_config(conllu_dir, fake_backend)
+    data["matrix"]["models"][2] = {"label": "broken", "model": {"backend": "pathy"}}
+    with caplog.at_level("INFO", logger="seflag"):
+        result = run_matrix(load_matrix(data))
+    files = [p for p in result.path.rglob("*") if p.is_file()]
+    assert {p.name for p in files} >= {"matrix.json", "table.md"} and any(p.suffix == ".json" for p in files)
+    for file in files:
+        text = file.read_text(encoding="utf-8")
+        assert str(conllu_dir.parent) not in text and str(Path.home()) not in text, file.name
+    cell = json.loads(next((result.path / "cells").glob("*.json")).read_text(encoding="utf-8"))
+    assert cell["config"]["dataset"]["path"] == "<local>/data"
+    assert "Failed: UD Latin × broken: no model at <local>/lemmas.bin" in (result.path / "table.md").read_text("utf-8")
+    assert str(conllu_dir) in caplog.text   # in full on the command line
+    assert str(conllu_dir) in json.dumps(result.cells[0].result.config)   # and in memory, for the API
+
+
+@pytest.mark.parametrize(("text", "public"), [
+    ("/home/user/.cache/seflag/tools/morpheus-1.0.3", "<local>/morpheus-1.0.3"),
+    ("~/models/x.vec", "<local>/x.vec"),
+    (r"C:\Users\me\x.vec, then", "<local>/x.vec, then"),
+    ("file:///home/user/x.conllu", "<local>/x.conllu"),
+    ("Cannot read /tmp/abc/file.json: [Errno 2]", "Cannot read <local>/file.json: [Errno 2]"),
+    ("uv run --with-editable /home/user/dev/seflag --with https://huggingface.co/a/b/resolve/c/x.whl python",
+     "uv run --with-editable <local>/seflag --with https://huggingface.co/a/b/resolve/c/x.whl python"),
+    # unchanged: URLs, paths relative to the configuration, other slashes
+    ("https://zenodo.org/api/records/1/files/a.vec/content", None), ("data/test.conllu", None),
+    ("u/v and j/i, 3/4, PRS/GEO, a / b", None), ("<local>/x.vec", None),
+])
+def test_local_paths_are_replaced(text, public):
+    from seflag.provenance import public as make_public
+    found = set()
+    assert make_public({"key": [text]}, found) == {"key": [public or text]}
+    assert bool(found) == (public is not None)

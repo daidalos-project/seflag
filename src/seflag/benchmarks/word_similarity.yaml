@@ -1,0 +1,72 @@
+# SEFLAG benchmark: word similarity (Spearman correlation with human ratings)
+# One of the evaluation matrices whose results are listed in the repository README and in the documentation
+# (docs/results). Each model is evaluated under the conditions that suit it best (see the comments), so that the
+# scores show what the model can do. Run with: seflag run word_similarity.yaml
+name: benchmark-word-similarity
+language: grc
+task:
+  type: word_similarity
+  oov: skip   # pairs with words outside the vocabulary are skipped; their share is reported as coverage
+matrix:
+  datasets:
+    - label: AGREE (Ancient Greek)
+      dataset:
+        source: word_pairs
+        url: https://zenodo.org/api/records/8027490/files/2_agree_task2.json/content
+        checksum: md5:3f037ae1ad530f9098eda1e64e19243a
+        format: json
+        records_key: pairs
+        pair_field: pair
+        score_field: score
+  models:
+    - label: fastText CBOW 50
+      model:
+        backend: gensim
+        url: https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim50.vec/content
+        checksum: md5:7b00b76b14647e9c9dd97b815d115611
+        format: word2vec_text   # the .vec file: the same vectors as the .bin file, without subwords
+        case_insensitive: true  # the vocabulary is lowercased (ENCODING.md)
+    - label: fastText CBOW 100
+      model:
+        backend: gensim
+        url: https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim100.vec/content
+        checksum: md5:abe5a99b83bdcb5123c2520398a6ed92
+        format: word2vec_text   # the .vec file: the same vectors as the .bin file, without subwords
+        case_insensitive: true  # the vocabulary is lowercased (ENCODING.md)
+    - label: fastText CBOW 150
+      model:
+        backend: gensim
+        url: https://zenodo.org/api/records/7630945/files/grc_fasttext_cbow_nn2_xn10_dim150.vec/content
+        checksum: md5:c05bc78cf255b34c771663ab75db1255
+        format: word2vec_text   # the .vec file: the same vectors as the .bin file, without subwords
+        case_insensitive: true  # the vocabulary is lowercased (ENCODING.md)
+    - label: fastText skip-gram 50
+      model:
+        backend: gensim
+        url: https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim50.vec/content
+        checksum: md5:3653ec493e03f56b228c64c520532cb8
+        format: word2vec_text   # the .vec file: the same vectors as the .bin file, without subwords
+        case_insensitive: true  # the vocabulary is lowercased (ENCODING.md)
+    - label: fastText skip-gram 100
+      model:
+        backend: gensim
+        url: https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim100.vec/content
+        checksum: md5:1aa80199cec5b36437085dbbc73536d6
+        format: word2vec_text   # the .vec file: the same vectors as the .bin file, without subwords
+        case_insensitive: true  # the vocabulary is lowercased (ENCODING.md)
+    - label: fastText skip-gram 150
+      model:
+        backend: gensim
+        url: https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim150.vec/content
+        checksum: md5:f49be78c9e5babeabe39d3de324affa6
+        format: word2vec_text   # the .vec file: the same vectors as the .bin file, without subwords
+        case_insensitive: true  # the vocabulary is lowercased (ENCODING.md)
+    - label: fastText skip-gram 300
+      model:
+        backend: gensim
+        url: https://zenodo.org/api/records/7630945/files/grc_fasttext_skipgram_nn2_xn10_dim300.vec/content
+        checksum: md5:142ac279b44f1a881831838898660d4f
+        format: word2vec_text   # the .vec file: the same vectors as the .bin file, without subwords
+        case_insensitive: true  # the vocabulary is lowercased (ENCODING.md)
+  table:
+    digits: 4
