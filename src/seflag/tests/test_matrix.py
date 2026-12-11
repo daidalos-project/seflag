@@ -150,14 +150,17 @@ def test_result_files_contain_no_local_paths(conllu_dir, fake_backend, monkeypat
         result = run_matrix(load_matrix(data))
     files = [p for p in result.path.rglob("*") if p.is_file()]
     assert {p.name for p in files} >= {"matrix.json", "table.md"} and any(p.suffix == ".json" for p in files)
+    # every spelling of the local directories: native (backslashes on Windows), escaped in JSON, with forward slashes
+    spellings = {form for d in (conllu_dir.parent, Path.home())
+                 for form in (str(d), json.dumps(str(d))[1:-1], d.as_posix())}
     for file in files:
         text = file.read_text(encoding="utf-8")
-        assert str(conllu_dir.parent) not in text and str(Path.home()) not in text, file.name
+        assert not [s for s in spellings if s in text], file.name
     cell = json.loads(next((result.path / "cells").glob("*.json")).read_text(encoding="utf-8"))
     assert cell["config"]["dataset"]["path"] == "<local>/data"
     assert "Failed: UD Latin × broken: no model at <local>/lemmas.bin" in (result.path / "table.md").read_text("utf-8")
     assert str(conllu_dir) in caplog.text   # in full on the command line
-    assert str(conllu_dir) in json.dumps(result.cells[0].result.config)   # and in memory, for the API
+    assert result.cells[0].result.config["dataset"]["path"] == str(conllu_dir)   # and in memory, for the API
 
 
 @pytest.mark.parametrize(("text", "public"), [
